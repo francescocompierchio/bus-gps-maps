@@ -1,0 +1,49 @@
+name: Bus GPS - bollettino viabilita CCISS
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: busgps-traffic-live
+  cancel-in-progress: false
+jobs:
+  traffic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public traffic bulletin
+        run: |
+          python - <<'PY'
+          import urllib.request, xml.etree.ElementTree as ET, email.utils, time, json, re
+          url='https://www.cciss.it/web/cciss/rss-feed'
+          req=urllib.request.Request(url,headers={'Accept':'application/rss+xml, application/xml, text/xml'})
+          with urllib.request.urlopen(req,timeout=25) as r:
+              if not r.url.startswith('https://www.cciss.it/'): raise ValueError('Unexpected source')
+              raw=r.read(524289)
+          if len(raw)>524288 or b'<!DOCTYPE' in raw.upper(): raise ValueError('Invalid feed')
+          now=int(time.time()*1000); rows=[]
+          for item in ET.fromstring(raw).findall('./channel/item')[:150]:
+              road=(item.findtext('title') or '').strip()
+              desc=(item.findtext('description') or '').lower()
+              try: stamp=int(email.utils.parsedate_to_datetime(item.findtext('pubDate')).timestamp()*1000)
+              except (ValueError,TypeError,OverflowError): continue
+              if not road or len(road)>180 or len(desc)>3000 or not now-900000<=stamp<=now+120000: continue
+              if re.search(r'incidente|sinistro',desc): kind='Incidente'
+              elif re.search(r'chius[oa]|chiusura|interdett[oa]',desc): kind='Chiusura segnalata'
+              elif re.search(r'coda|code |congestion|traffico rallentato|rallentament',desc): kind='Traffico rallentato'
+              elif re.search(r'veicolo fermo|avaria|ostacol',desc): kind='Ostacolo segnalato'
+              else: continue
+              rows.append(dict(road=road,kind=kind,time=stamp))
+          with open('traffic-live.json','w',encoding='utf-8') as f: json.dump(dict(source='CCISS',fetchedAt=now,events=rows),f,ensure_ascii=False,separators=(',',':'))
+          PY
+      - name: Update factual bulletin
+        run: |
+          git config user.name "Bus GPS traffic"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add traffic-live.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update CCISS traffic bulletin"
+          git push
