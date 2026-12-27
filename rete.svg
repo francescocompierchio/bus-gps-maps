@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 600" preserveAspectRatio="none">
+<defs>
+ <pattern id="b" width="93" height="73" patternUnits="userSpaceOnUse">
+ <rect width="93" height="73" fill="#edeff1"/>
+ <path d="M8 8h30v12H20v10H8zm37 0h37v21H66V17H45zM10 44h20v19H10zm28-6h14v22H38zm23 0h22v11H61zm1 17h18v7H62z" fill="#dfe4ea"/>
+ <path d="M0 0H93V73H0z" fill="none" stroke="#fff" stroke-width="8"/></pattern>
+ <pattern id="west" width="86" height="67" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+ <path d="M0 0H86V67H0z" fill="#ecf0f3" stroke="#fff" stroke-width="8"/>
+ <path d="M7 8h14v23H7zM27 8h22v19H27zm29 0h22v23H56zM8 36h23v23H8zm32 0h16v23H40zm23 0h15v23H63z" fill="#dce2e7"/></pattern>
+ <pattern id="east" width="134" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+ <rect width="134" height="90" stroke="white" stroke-width="10" fill="#ecf0f4"/>
+ <path d="M68 0V90M0 45h69" stroke="white" stroke-width="4"/><path d="M11 10h42v22H11zm0 42h17v24H11zm25 0h23v24H36zm43-40h40v19H79zm0 26h13v40H79zm19 0h22v39H98z" fill="#dee4e9"/></pattern>
+ <pattern id="trees" width="45" height="42" patternUnits="userSpaceOnUse"><rect width="45" height="42" fill="#c6e8d0"/><circle cx="10" cy="8" r="6" fill="#b9e2c6"/><circle cx="34" cy="26" r="5" fill="#b8e3c9"/></pattern>
+ <path id="river" d="M430 -48C423 74 408 89 433 151S501 247 457 314S322 365 318 450S358 509 345 665"/>
+ <path id="roads" d="M-20 174H234L388 20H870M-10 268H212L390 166H590L826 32M-20 345H316L516 228H856M140 -30V350L225 497L550 607M191 345V234L312 112H515L660 178H880M310 110 221 -13M30 616 193 345 246 438 391 484H590L658 416V-10M659 416 840 522M-10 474H119L269 529 570 532 748 349H841M312 112V345M559 240V486M475 300 700 300M435 595V361L378 310M792 -10V628M748 350 840 205"/>
+ <path id="rail" d="M650 -45Q630 32 575 86L242 445Q189 505 194 635"/>
+</defs>
+<rect width="840" height="600" fill="url(#b)"/>
+<path d="M-4 -1H240L335 111 195 248H-10ZM0 410H210L337 467 340 603H0ZM600 494L658 412 847 534V608H563Z" fill="url(#west)"/>
+<path d="M191 236 323 115 573 113 775 4H841V216H520L311 344H191ZM297 345 512 224H656V408L581 477H391L274 436Z" fill="url(#east)"/>
+<path d="M-10-10H104L144 51 98 135 0 114ZM362-2h210l-20 52-167 29ZM8 572 69 469 98 505 172 549 170 606H5ZM658 609l67-93 111 65v36ZM674 261h84v63h-84zM46 183h69v58H46zM308 356l52-12 17 42-49 47H298ZM540 235h102v57H532Z" fill="url(#trees)"/>
+<use href="#river" fill="none" stroke="#c3e9d8" stroke-width="63"/>
+<use href="#river" fill="none" stroke="#92d5ed" stroke-width="38"/>
+<use href="#river" fill="none" stroke="#a9def1" stroke-width="33"/>
+<path d="M11 6Q25 37 88 64L40 137M330 430l-34 75-33 42M388 117 406 197 346 267M624 18 670 104 747 105 781 150M405 23 531 80M715 269l98 69M548 492 596 588M-4 387h99l53 50M296 318l30 123" fill="none" stroke="white" stroke-width="4"/>
+<use href="#roads" stroke="#d7dfe7" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<use href="#roads" stroke="white" stroke-width="10" fill="none" stroke-linejoin="round"/>
+<path d="M-30 47Q55 71 151 22T279 31L374 112M800 -42Q725 72 717 158T732 316Q745 458 652 513L472 639" fill="none" stroke="#fefefe" stroke-width="16"/>
+<path d="M-30 47Q55 71 151 22T279 31L374 112M800 -42Q725 72 717 158T732 316Q745 458 652 513L472 639" fill="none" stroke="#f8dfa0" stroke-width="10"/>
+<use href="#rail" fill="none" stroke="#bdc9d2" stroke-width="6"/><use href="#rail" fill="none" stroke="white" stroke-width="3" stroke-dasharray="6 5"/>
+<g transform="translate(513,388) rotate(-17)">
+ <rect x="-73" y="-57" width="146" height="114" rx="33" fill="#c5e8d2" stroke="white" stroke-width="4"/>
+ <rect x="-54" y="-37" width="108" height="74" rx="35" fill="none" stroke="#eca991" stroke-width="8"/>
+ <path d="M-36 -23h72v46h-72zM0-23v46" fill="#9ad8b3" stroke="white" stroke-width="1.5"/><circle r="8" fill="none" stroke="white" stroke-width="1.5"/></g>
+<rect x="63" y="303" width="64" height="85" rx="5" fill="#d6e0e9" stroke="white" stroke-width="4"/>
+<rect x="714" y="158" width="55" height="121" rx="8" fill="#d6e0e9" stroke="white" stroke-width="4"/>
+<path d="M727 168v95m11-95v95m11-95v95M72 319h40m-40 12h40m-40 12h40m-40 12h40m-40 12h40" stroke="#bdcbd9" stroke-width="5"/>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="600" fill="#72849a" stroke="#f7fafb" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+ <text x="58" y="411" fill="#435a78" font-size="18">Deposito</text>
+ <text x="692" y="287" fill="#435a78" font-size="18">Terminal</text>
+ <text x="63" y="141" font-size="13" letter-spacing="2">PARCO</text>
+ <text x="435" y="197" font-size="14" letter-spacing="2">CENTRO</text>
+ <text x="489" y="453" font-size="14">Stadio</text>
+ <text x="604" y="558" font-size="13" letter-spacing="2">BORGO SUD</text>
+ <text x="160" y="74" font-size="13" letter-spacing="2">COLLINA</text>
+ <text x="111" y="532" font-size="12" letter-spacing="2" transform="rotate(-15 111 532)">GIARDINI</text>
+ <text x="537" y="144" font-size="13" transform="rotate(24 537 144)">Anello nord</text>
+</g></svg>
