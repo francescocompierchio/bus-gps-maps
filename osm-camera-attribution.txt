@@ -1,0 +1,7 @@
+Camera points: © OpenStreetMap contributors under Open Database License (ODbL 1.0).
+Source dataset: https://speedcams.world/download/italy ; https://speedcams.world/downloads/it/it-all.csv
+Data snapshot: 20 December 2026. Filtered to type=fixed and country_code=IT. 5146 points.
+License: https://opendatacommons.org/licenses/odbl/1-0/
+Attribution: https://www.openstreetmap.org/copyright and https://speedcams.world/data-sources
+No confirmation of current activity, validity, direction or exact road lane. Only mapped references.
+The ODbL database is provided separately as osm-fixed-camera-source-20261220.csv.

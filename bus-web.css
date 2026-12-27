@@ -346,7 +346,28 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 .navigationMode .overviewTools{bottom:176px}
 .navigationMode .tripExpanded .overviewTools{bottom:auto}
 @media(min-width:700px){.navigationMode .overviewTools{bottom:auto}}
-.webMapTip{padding:10px 12px;border-radius:12px;background:#edf3ff;color:#254369;font-size:.86rem}
-#webImportMap{width:100%;margin-bottom:9px;min-height:44px;background:#eff5ff;color:#1858b6;border-color:#c5d6ef}
-#quickRoute .dockSubtitle{font-size:.77rem}
-@supports(padding:max(0px)){.navigationMode>header{top:max(10px,env(safe-area-inset-top))}.navigationMode .navigationWorkspace>.quickRoute{bottom:max(10px,env(safe-area-inset-bottom))}}
+
+/* Perspective route preview: actual geometry, distinct from live guidance. */
+.routePerspective{position:fixed;inset:0;z-index:2500;background:#e3e8de;overflow:hidden;color:#162a43;isolation:isolate}
+.routePerspectiveMap{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.routePerspectiveTop{position:absolute;left:12px;right:12px;top:max(12px,env(safe-area-inset-top));border-radius:20px;padding:15px 50px 16px 18px;background:#153b80;color:#fff;box-shadow:0 6px 24px #172b5540;display:grid;gap:4px;max-width:760px;margin:auto}
+.routePerspectiveBadge{font-size:.72rem;letter-spacing:.065em;font-weight:800;color:#dce7ff}
+.routePerspectiveDistance{font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.04}
+.routePerspectiveInstruction{font-size:clamp(1rem,3.8vw,1.3rem);font-weight:680;line-height:1.22}
+.routePerspectiveClose{position:absolute;right:9px;top:10px;width:42px;height:42px;border:0;border-radius:50%;background:#fff;color:#173b7a;font-size:26px;font-weight:700;line-height:1}
+.routePerspectiveToggle{position:absolute;right:14px;top:39%;background:#fff;border:1px solid #d5e0e6;border-radius:14px;width:51px;height:51px;color:#153b80;font-weight:800;box-shadow:0 5px 16px #32445c20}
+.routePerspectiveFooter{position:absolute;bottom:max(10px,env(safe-area-inset-bottom));left:10px;right:10px;max-width:760px;margin:auto;padding:14px 14px 11px;background:#fff;border-radius:23px;box-shadow:0 -4px 24px #223a4c26;display:grid;gap:10px}
+.routePerspectiveWarning{background:#fff0d6;color:#825008;padding:8px 10px;border-radius:10px;font-weight:750;font-size:.81rem}
+.routePerspectiveData{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;text-align:center}
+.routePerspectiveMetric{display:grid;gap:2px;min-width:0}
+.routePerspectiveMetric strong{font-size:clamp(.96rem,3.9vw,1.5rem);white-space:nowrap;letter-spacing:-.03em}
+.routePerspectiveMetric span{font-size:.68rem;color:#596d80}
+.routePerspectiveControls{display:flex;align-items:center;gap:7px;min-width:0}
+.routePerspectiveControls button{font-size:.77rem;min-height:44px;background:#eaf1ff;border:0;border-radius:11px;color:#15408f;font-weight:750;white-space:nowrap;padding:7px 8px}
+.routePerspectiveControls input{min-width:42px;flex:1;accent-color:#1769e7;max-width:100%}
+.routePerspectiveCredit{font-size:.64rem;color:#526477;text-align:center}
+@media(min-width:800px){.routePerspectiveTop,.routePerspectiveFooter{left:24px;right:auto;width:410px}.routePerspectiveToggle{top:22px;right:22px}}
+
+.routeTraffic{padding:10px 12px;border:1px solid #e6d4ad;background:#fff7e6;color:#60420d;border-radius:12px;display:grid;gap:4px;margin:6px 0}.routeTraffic ul{margin:0;padding-left:17px;font-size:.81rem}.routeTraffic small{font-size:.72rem}.routeTraffic a{color:#15408f;font-size:.78rem;font-weight:700}
+
+.routePerspectiveTraffic{background:#ffead0;border-radius:10px;padding:8px 10px;color:#774207;font-weight:700;font-size:.73rem}.routePerspectiveCameraNote{font-size:.67rem;color:#75582a;line-height:1.28}

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'">
 <meta name="theme-color" content="#ffffff">
 <title>Bus GPS Web</title>
 <link rel="icon" href="brand.svg"><link rel="manifest" href="bus-web.webmanifest"><link rel="apple-touch-icon" href="bus-web-icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="bus-web.css">
-<script defer src="bus-web-bridge.js"></script><script defer src="bus-web-app.js"></script>
+<link rel="stylesheet" href="bus-web.css?v=3">
+<script defer src="bus-web-bridge.js?v=3"></script><script defer src="bus-web-app.js?v=3"></script>
 </head>
 <body class="booting">
 <p id="bootStatus" class="bootStatus" role="status">Apertura Bus GPS…</p>
