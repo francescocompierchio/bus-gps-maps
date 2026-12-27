@@ -1,0 +1,2 @@
+# Invariante dell'interfaccia Bus GPS
+La dicitura "Un progetto di Francesco Compierchio" deve restare sempre visibile nell'intestazione della home e nella vista percorso/navigazione, anche quando il pannello viaggio è chiuso o la barra del browser è aperta. Non eliminarla né occultarla. La firma già presente nel pannello e nei crediti va conservata. Colori e logo possono evolvere senza alterare la firma. Eseguire il test creator-identity.test.mjs e il controllo visuale check-signature-028.cjs prima di pubblicare una release.

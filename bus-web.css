@@ -371,3 +371,15 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 .routeTraffic{padding:10px 12px;border:1px solid #e6d4ad;background:#fff7e6;color:#60420d;border-radius:12px;display:grid;gap:4px;margin:6px 0}.routeTraffic ul{margin:0;padding-left:17px;font-size:.81rem}.routeTraffic small{font-size:.72rem}.routeTraffic a{color:#15408f;font-size:.78rem;font-weight:700}
 
 .routePerspectiveTraffic{background:#ffead0;border-radius:10px;padding:8px 10px;color:#774207;font-weight:700;font-size:.73rem}.routePerspectiveCameraNote{font-size:.67rem;color:#75582a;line-height:1.28}
+
+
+/* Creator identity is an invariant: always above the map, independent of dock state. */
+.creatorSignature{display:none}
+.navigationMode>header .creatorSignature{display:block;text-align:center;padding:0 10px 7px;font-size:.78rem;line-height:1.28;color:#52647e;white-space:nowrap;letter-spacing:0;font-weight:500}
+.navigationMode>header .creatorSignature strong{font-weight:770;color:#1858b6}
+.navigationMode .destinationSearch,.navigationMode .navigationWorkspace>.plannerCover,.navigationMode .navigationWorkspace>.navigationSettings{top:94px}
+.navigationMode .navigationWorkspace>.plannerCover,.navigationMode .navigationWorkspace>.navigationSettings{max-height:calc(100% - 106px)}
+.navigationMode .tripExpanded .overviewTools{top:164px}
+.routeCreatorSignature{font-size:.73rem;font-weight:600;line-height:1.25;color:#e3edff}
+@supports(height:100dvh){.navigationMode main.wrap{height:100dvh}}
+@media(min-width:700px){.navigationMode .tripExpanded .overviewTools{top:18px}}
