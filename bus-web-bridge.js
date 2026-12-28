@@ -31,7 +31,7 @@ function status(message,done=0,total=0,running=false){
 
 function getWorker(){if(worker)return worker;worker=new Worker('bus-web-worker.js?v=11');worker.onmessage=e=>{const m=e.data;if(m.kind==='map'){ready=m.installed;window.tbNativeMapStatus?.(ready);if(ready){if(busy){busy=false;status('Mappa installata e verificata.',1,1,false);}else window.tbNativeDownloadStatus?.('Cartografia disponibile su questo dispositivo.',0,0,false);refreshStorage();}}
  if(m.kind==='progress'){if(m.route){document.getElementById('nativeResult').textContent=m.message;}else{busy=!m.finished;status(m.message,m.done,m.total,busy);}}
- if(m.kind==='error'){busy=false;status(m.message);}
+ if(m.kind==='error'){busy=false;const message=String(m.message||'Errore di installazione');status(/No space available|QuotaExceededError|Spazio browser insufficiente/i.test(message)?'Spazio browser insufficiente. Libera almeno 1,9 GB e, se stai usando la navigazione privata, apri una scheda normale. Poi importa di nuovo.':message);}
  if(m.kind==='route'){if(m.id===routeId){finishRoute();window.tbNativeRoute?.(JSON.stringify(m.data),m.id);}}
 };worker.onerror=()=>{busy=false;failRoute('Il motore web ha interrotto il calcolo. Riprova da una fermata precisa.');status('Il motore web non è disponibile su questo dispositivo. Riprova.');resetWorker();};return worker}
 // Italy legacy snapshot: only the exact official archive can be installed.
