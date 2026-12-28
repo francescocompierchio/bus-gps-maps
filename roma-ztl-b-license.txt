@@ -1,0 +1,8 @@
+Roma Servizi per la Mobilità S.r.l. — ZTL AF1 VAM (ZTL B bus turistici).
+Source item: https://www.arcgis.com/home/item.html?id=07629219aa5147aa954ac946c9e29df8
+Original geometry dated 2022-04-21, item metadata 2024-01-10.
+Original data and the independent BusGPS B data adaptation are licensed Creative Commons Attribution-ShareAlike 4.0 International: https://creativecommons.org/licenses/by-sa/4.0/
+Modification: coordinate axes swapped for the BusGPS data module and provenance metadata added. No geometry simplified. Neither this adaptation nor use in BusGPS implies endorsement by Roma Servizi per la Mobilità.
+The data component is separately licensed; this notice does not change the license of BusGPS program code or unrelated datasets.
+Published data: roma-ztl-b-original.geojson and roma-ztl-b-data.mjs.
+The geometry is advisory only, not a current authorization or proof of a traffic restriction.
