@@ -340,8 +340,10 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 .vehicleQuickPresets small{font-size:.77rem;line-height:1.2;color:#435b7a}
 .routeReviewWarning{padding:9px 10px;border:1px solid #e6cc98;background:#fff2d6;color:#644613;border-radius:10px;font-weight:650}
 .alternateStops{display:grid;gap:8px;margin:10px 0}.alternateStops button{min-height:44px;text-align:left;color:#1858b6;white-space:normal;line-height:1.35}
-/* Keep map controls clear of the compact trip card. */
-.navigationMode .overviewTools{bottom:145px}
+/* Creator attribution stays visible whenever the trip card is visible. */
+.dockSignature{margin:2px 0 0;padding-top:5px;border-top:1px solid #e6edf5;text-align:center;font-size:.78rem;color:#52647e;line-height:1.35;letter-spacing:0}
+.dockSignature strong{font-weight:750;color:#1858b6}
+.navigationMode .overviewTools{bottom:176px}
 .navigationMode .tripExpanded .overviewTools{bottom:auto}
 @media(min-width:700px){.navigationMode .overviewTools{bottom:auto}}
 
@@ -353,7 +355,13 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 .routePerspectiveDistance{font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.04}
 .routePerspectiveInstruction{font-size:clamp(1rem,3.8vw,1.3rem);font-weight:680;line-height:1.22}
 .routePerspectiveClose{position:absolute;right:9px;top:10px;width:42px;height:42px;border:0;border-radius:50%;background:#fff;color:#173b7a;font-size:26px;font-weight:700;line-height:1}
-.routePerspectiveToggle{position:absolute;right:14px;top:39%;background:#fff;border:1px solid #d5e0e6;border-radius:14px;width:51px;height:51px;color:#153b80;font-weight:800;box-shadow:0 5px 16px #32445c20}
+.routePerspectiveMapTools{position:absolute;right:12px;top:36%;display:grid;gap:7px;z-index:2}
+.routePerspectiveToggle{background:#fff;border:1px solid #d5e0e6;border-radius:14px;width:55px;min-height:48px;color:#153b80;font-weight:800;font-size:1.15rem;box-shadow:0 3px 12px #32445c20;padding:0 4px}
+.routePerspectiveToggle:first-child{font-size:.77rem}
+.routePerspectiveToggle[aria-pressed=true]{color:#fff;background:#153b80;border-color:#153b80}
+.routePerspectiveToggle:disabled{opacity:.55}
+.routePerspectiveToggle:focus-visible{outline:3px solid #e8ad30;outline-offset:2px}
+.routePerspectiveScale{position:absolute;left:12px;top:50%;background:#ffffffda;color:#153b80;font-size:.67rem;padding:3px 7px;border-radius:6px;pointer-events:none}
 .routePerspectiveFooter{position:absolute;bottom:max(10px,env(safe-area-inset-bottom));left:10px;right:10px;max-width:760px;margin:auto;padding:14px 14px 11px;background:#fff;border-radius:23px;box-shadow:0 -4px 24px #223a4c26;display:grid;gap:10px}
 .routePerspectiveWarning{background:#fff0d6;color:#825008;padding:8px 10px;border-radius:10px;font-weight:750;font-size:.81rem}
 .routePerspectiveData{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;text-align:center}
@@ -364,7 +372,7 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 .routePerspectiveControls button{font-size:.77rem;min-height:44px;background:#eaf1ff;border:0;border-radius:11px;color:#15408f;font-weight:750;white-space:nowrap;padding:7px 8px}
 .routePerspectiveControls input{min-width:42px;flex:1;accent-color:#1769e7;max-width:100%}
 .routePerspectiveCredit{font-size:.64rem;color:#526477;text-align:center}
-@media(min-width:800px){.routePerspectiveTop,.routePerspectiveFooter{left:24px;right:auto;width:410px}.routePerspectiveToggle{top:22px;right:22px}}
+@media(min-width:800px){.routePerspectiveTop,.routePerspectiveFooter{left:24px;right:auto;width:410px}.routePerspectiveMapTools{top:24px;right:22px}.routePerspectiveScale{left:456px}}
 
 .routeTraffic{padding:10px 12px;border:1px solid #e6d4ad;background:#fff7e6;color:#60420d;border-radius:12px;display:grid;gap:4px;margin:6px 0}.routeTraffic ul{margin:0;padding-left:17px;font-size:.81rem}.routeTraffic small{font-size:.72rem}.routeTraffic a{color:#15408f;font-size:.78rem;font-weight:700}
 
@@ -383,3 +391,24 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 .routeCreatorSignature{font-size:.73rem;font-weight:600;line-height:1.25;color:#e3edff}
 @supports(height:100dvh){.navigationMode main.wrap{height:100dvh}}
 @media(min-width:700px){.navigationMode .tripExpanded .overviewTools{top:18px}}
+
+.updateNotice{display:inline-block;margin-left:8px;font-size:.73rem;font-weight:800;color:#1958b6;text-decoration:underline;}
+
+#vehicleDialog .vehicleMassWarning:not([hidden]){position:sticky;top:0;z-index:3;max-height:30vh;overflow:auto;background:#fff0ee;border:2px solid #b91c1c;color:#801711;padding:12px;border-radius:10px;font-weight:650;font-size:.92rem;line-height:1.35;box-shadow:0 3px 8px #2c191222;margin:0 0 8px}#vehicleDialog input[aria-invalid="true"]{border:2px solid #b91c1c} .fieldSearchStatus{display:block;color:#334861;background:#fff;padding:6px 12px;font-size:.79rem;line-height:1.35;overflow-wrap:anywhere;min-height:0} .fieldSearchStatus:empty{display:none}.routeBlockNotice{border-left:4px solid #a72523;color:#801711;background:#fff0ee;padding:10px 12px;border-radius:7px;line-height:1.4}.coverageFacts{padding:9px 10px;display:grid;gap:4px;background:#edf3f7;border-radius:10px;font-size:.82rem;line-height:1.35}.coverageFacts div{display:flex;justify-content:space-between;gap:8px}.coverageFacts b{white-space:normal;text-align:end}
+
+#vehicleDialog .vehicleMassWarning.estimateDiff:not([hidden]){background:#fff7d5;border-color:#946200;color:#79510a}
+
+.placePick:disabled{opacity:1!important;cursor:not-allowed;color:#42566e;background:#f4f6f9;border-color:#cdd5df}.placePick:disabled b,.placePick:disabled small{color:#42566e!important;opacity:1!important}
+/* Clear single A/B search: origin always visible, GPS action in the same row. */
+.navigationMode .destinationSearch.tripSearchPanel{display:grid;gap:5px;padding:7px;background:#fff;border:1px solid #dfe5ec;border-radius:20px;max-height:42vh;overflow-y:auto;overscroll-behavior:contain}
+.tripSearchPanel .tripOrigin{padding:0!important;margin:0!important;border:0!important;background:#fff!important;display:grid;gap:2px;min-width:0}
+.tripSearchPanel .tripOrigin label{display:flex;align-items:center;gap:5px;margin:0;font-size:0}
+.tripSearchPanel #cityFromQuery{min-width:0;flex:1;background:#f4f7fb;color:#17243a;border:1px solid #d8e2ee;border-radius:13px;font-size:.95rem;min-height:44px;padding:0 10px;display:block}
+.tripSearchPanel .quickGps{position:static!important;min-height:44px;min-width:108px;padding:0 8px;border:0;border-radius:13px;background:#e8f0ff;color:#1858b6;font-size:.77rem;white-space:nowrap;flex-shrink:0}
+.tripSearchPanel #cityEndFinder{background:#f4f7fb;border-radius:13px;margin:0;padding:0;min-width:0}
+.tripSearchPanel #cityToQuery{height:44px;min-height:44px;font-size:.95rem}
+.tripSearchPanel #cityStatus,.tripSearchPanel .fieldSearchStatus{margin:0;padding:0 4px;color:#465b74;font-size:.76rem;line-height:1.3}
+.tripSearchPanel #cityStatus:empty,.tripSearchPanel .fieldSearchStatus:empty{display:none}
+.tripSearchPanel .directPlaceResults{max-height:23vh;overflow:auto;overscroll-behavior:contain}
+@media(max-width:699px){.navigationMode .tripExpanded .overviewTools{top:calc(var(--trip-search-bottom,190px) + 7px);bottom:auto}.navigationMode .destinationSearch{right:12px;left:12px}}
+.routePerspectiveScale::before{content:"";display:block;width:70px;height:2px;background:#153b80;margin:2px 0;border-radius:1px}
