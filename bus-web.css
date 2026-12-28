@@ -412,3 +412,4 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 .tripSearchPanel .directPlaceResults{max-height:23vh;overflow:auto;overscroll-behavior:contain}
 @media(max-width:699px){.navigationMode .tripExpanded .overviewTools{top:calc(var(--trip-search-bottom,190px) + 7px);bottom:auto}.navigationMode .destinationSearch{right:12px;left:12px}}
 .routePerspectiveScale::before{content:"";display:block;width:70px;height:2px;background:#153b80;margin:2px 0;border-radius:1px}
+.routePerspectiveScale{max-width:min(245px,calc(100% - 90px));line-height:1.28;overflow-wrap:anywhere}

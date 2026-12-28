@@ -1,0 +1,4 @@
+OpenStreetMap contributors — https://www.openstreetmap.org/copyright
+Database licensed under Open Database Licence 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Extract source: Geofabrik Italy, 2026-12-26 — https://download.geofabrik.de/europe/italy.html
+Generated derivative: italy-stop-index-20261226.json, exact coordinates and IDs of mapped bus stop nodes; 152731 nodes; 126250 named. The extract is not proof of legal country boundaries or coach-service/access, current signage, clearance or permission. No clearance or safety is inferred.
