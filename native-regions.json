@@ -1008,5 +1008,57 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "UG"
+  },
+  {
+    "id": "zambia",
+    "name": "Zambia",
+    "file": "BusGPS-zambia-20261227.tbv",
+    "bytes": 91410704,
+    "sha256": "a9d8657c332f64ed22dbfbc23f4b2e43a722efbd16cb952756b07c599102ee9a",
+    "unpacked": 212840448,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch16/BusGPS-zambia-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "ZM"
+  },
+  {
+    "id": "zimbabwe",
+    "name": "Zimbabwe",
+    "file": "BusGPS-zimbabwe-20261227.tbv",
+    "bytes": 57255637,
+    "sha256": "ca2bb670dd0213ab655e8b57a9a779a72a1f40f48ad18a9190729bb907baf42f",
+    "unpacked": 129949696,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch16/BusGPS-zimbabwe-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "ZW"
+  },
+  {
+    "id": "malawi",
+    "name": "Malawi",
+    "file": "BusGPS-malawi-20261227.tbv",
+    "bytes": 93559588,
+    "sha256": "ab20224aaf42c49e8fbdcb93f0e550a7d6abbf76ec9788ca7efd132206872cfa",
+    "unpacked": 222885888,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch16/BusGPS-malawi-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "MW"
+  },
+  {
+    "id": "ecuador",
+    "name": "Ecuador",
+    "file": "BusGPS-ecuador-20261227.tbv",
+    "bytes": 106046606,
+    "sha256": "c02bcc271e1765e3820c9b80828d5c6eef4e3c1f8e5969e0d9b72b4b59f4e603",
+    "unpacked": 271634432,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch16/BusGPS-ecuador-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "EC"
   }
 ]
