@@ -1190,5 +1190,18 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "NP"
+  },
+  {
+    "id": "noord-holland",
+    "name": "Nederland · Noord-Holland",
+    "file": "BusGPS-noord-holland-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch20/BusGPS-noord-holland-20261227.tbv",
+    "sha256": "1c12f12451e1e8e91ea49412d1dd1c664c3919398e045f3c2fcf94513c77ed86",
+    "bytes": 62958689,
+    "unpacked": 190595072,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "NL"
   }
 ]
