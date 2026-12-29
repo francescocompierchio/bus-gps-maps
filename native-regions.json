@@ -1060,5 +1060,31 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "EC"
+  },
+  {
+    "id": "niger",
+    "name": "Niger",
+    "file": "BusGPS-niger-20261227.tbv",
+    "bytes": 48599037,
+    "sha256": "ca3734f682e04de400e4abbf99d841c38b23085ef0ae9871a5fc0994e0062a74",
+    "unpacked": 122445824,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch17/BusGPS-niger-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "NE"
+  },
+  {
+    "id": "cameroon",
+    "name": "Cameroon",
+    "file": "BusGPS-cameroon-20261227.tbv",
+    "bytes": 64796174,
+    "sha256": "6dac2a9e212f0350595ecd7c1b14995cb7dce549afbc56f68d0a521eb34dcdef",
+    "unpacked": 159174656,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch17/BusGPS-cameroon-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "CM"
   }
 ]
