@@ -755,4 +755,18 @@
     "source_date": "2026-12-27",
     "planning_only": true
   }
+,
+  {
+    "id": "italy",
+    "name": "Italia",
+    "file": "BusGPS-Italy-20261226-audit3.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/italy-20261226-audit3/BusGPS-Italy-20261226-audit3.tbv",
+    "sha256": "dab43ead77334a3fb8cd56e1f767568b90258bb5ba558d8cd3136f790d182bbe",
+    "bytes": 948197771,
+    "unpacked": 2526765056,
+    "published": true,
+    "source_date": "2026-12-26",
+    "planning_only": true,
+    "audit_revision": "audit3"
+  }
 ]
