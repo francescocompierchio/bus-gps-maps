@@ -839,5 +839,70 @@
     "planning_only": true,
     "country_code": "FR",
     "partial_coverage": true
+  },
+  {
+    "id": "lebanon",
+    "name": "Lebanon",
+    "file": "BusGPS-lebanon-20261227.tbv",
+    "sha256": "fc1b4438e1946acf3bee59a33cfa3a61a7bebd6f4ab6adc61cae869b8c4202cc",
+    "bytes": 31262267,
+    "unpacked": 80388096,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch13/BusGPS-lebanon-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "LB"
+  },
+  {
+    "id": "liberia",
+    "name": "Liberia",
+    "file": "BusGPS-liberia-20261227.tbv",
+    "sha256": "0c5363275b2807762dd543b74e6b594c331ea3971820f6d4587e3032c6d1d8e6",
+    "bytes": 14740071,
+    "unpacked": 39124992,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch13/BusGPS-liberia-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "LR"
+  },
+  {
+    "id": "sierra-leone",
+    "name": "Sierra Leone",
+    "file": "BusGPS-sierra-leone-20261227.tbv",
+    "sha256": "f37f21ed09ef5e1a220ce9486f24f3b7e6679776ff5a9decda5c2e917841d3ef",
+    "bytes": 21380227,
+    "unpacked": 54196224,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch13/BusGPS-sierra-leone-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "SL"
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "file": "BusGPS-honduras-20261227.tbv",
+    "sha256": "49150b79d20a365e9a27a5066d0e66e00b6660fb5d6f52c4b253248983d3569f",
+    "bytes": 39989425,
+    "unpacked": 104058880,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch13/BusGPS-honduras-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "HN"
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicaragua",
+    "file": "BusGPS-nicaragua-20261227.tbv",
+    "sha256": "92aea5fb898eaf5ed42cc1379e622bd354dc4837a7dc6360c4fe7813a749e6f1",
+    "bytes": 24230788,
+    "unpacked": 72730624,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch13/BusGPS-nicaragua-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "NI"
   }
 ]
