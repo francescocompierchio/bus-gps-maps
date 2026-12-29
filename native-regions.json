@@ -694,5 +694,65 @@
     "published": true,
     "source_date": "2026-12-27",
     "planning_only": true
+  },
+  {
+    "id": "bulgaria",
+    "name": "Bulgaria",
+    "file": "BusGPS-bulgaria-20261227.tbv",
+    "sha256": "47540c269b1390dac695a3d69dd6f11ff224ed88993348a6bae58c4872eed1dc",
+    "bytes": 118987005,
+    "unpacked": 310104064,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch11/BusGPS-bulgaria-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true
+  },
+  {
+    "id": "latvia",
+    "name": "Latvia",
+    "file": "BusGPS-latvia-20261227.tbv",
+    "sha256": "6e7f6640de3d50d5f66dabba0d6fe7dd6e15202f5c501e14a71a8f27f66b4faa",
+    "bytes": 85301483,
+    "unpacked": 232943616,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch11/BusGPS-latvia-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true
+  },
+  {
+    "id": "lithuania",
+    "name": "Lithuania",
+    "file": "BusGPS-lithuania-20261227.tbv",
+    "sha256": "e2d6bc393d657d4f2f2e0e056ab5efa8ec66a27116f99fe579a53ef19f929def",
+    "bytes": 97543959,
+    "unpacked": 267073536,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch11/BusGPS-lithuania-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true
+  },
+  {
+    "id": "romania",
+    "name": "Romania",
+    "file": "BusGPS-romania-20261227.tbv",
+    "sha256": "9529864080a6741cbda8ae38a690b179a8b961467091fbc5e283225d2587d1de",
+    "bytes": 202576427,
+    "unpacked": 528580608,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch11/BusGPS-romania-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true
+  },
+  {
+    "id": "serbia",
+    "name": "Serbia",
+    "file": "BusGPS-serbia-20261227.tbv",
+    "sha256": "df68037bd47e848ad7b8228bb2ea10b8bed2f5e4edf8c3fce591ac9a7ccaf7be",
+    "bytes": 118192230,
+    "unpacked": 325003264,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch11/BusGPS-serbia-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true
   }
 ]
