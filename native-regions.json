@@ -1086,5 +1086,57 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "CM"
+  },
+  {
+    "id": "angola",
+    "name": "Angola",
+    "file": "BusGPS-angola-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch18/BusGPS-angola-20261227.tbv",
+    "sha256": "bc6d5b845fceba325d862ba1d615b7717af672a2cd8327e22004747861a7ece0",
+    "bytes": 62419968,
+    "unpacked": 160065536,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "AO"
+  },
+  {
+    "id": "ethiopia",
+    "name": "Ethiopia",
+    "file": "BusGPS-ethiopia-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch18/BusGPS-ethiopia-20261227.tbv",
+    "sha256": "912a16b2b166198bbf980905a39af5cae610986de3c515c81aa3e3a86540c702",
+    "bytes": 96028102,
+    "unpacked": 238043136,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "ET"
+  },
+  {
+    "id": "mozambique",
+    "name": "Mozambique",
+    "file": "BusGPS-mozambique-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch18/BusGPS-mozambique-20261227.tbv",
+    "sha256": "e7477582e7ed03a6912f81699f397cf52bf4e46767b8c3365ad73b2d24fa0b58",
+    "bytes": 120823189,
+    "unpacked": 291753984,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "MZ"
+  },
+  {
+    "id": "bolivia",
+    "name": "Bolivia",
+    "file": "BusGPS-bolivia-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch18/BusGPS-bolivia-20261227.tbv",
+    "sha256": "54b3a569c08f694859fb4ffe19f12878450dc42967104900e2687b9dd2d90a7d",
+    "bytes": 139712642,
+    "unpacked": 348596224,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "BO"
   }
 ]
