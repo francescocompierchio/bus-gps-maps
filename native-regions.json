@@ -956,5 +956,57 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "MA"
+  },
+  {
+    "id": "namibia",
+    "name": "Namibia",
+    "file": "BusGPS-namibia-20261227.tbv",
+    "bytes": 28278431,
+    "sha256": "fd289d371d6939e4161ff52a76e8dcf3502c2dccf7073037b822f993667dc438",
+    "unpacked": 68943872,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch15/BusGPS-namibia-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "NA"
+  },
+  {
+    "id": "ghana",
+    "name": "Ghana",
+    "file": "BusGPS-ghana-20261227.tbv",
+    "bytes": 70443846,
+    "sha256": "c357a3cb2a308387ab787a6f953a821f90ae39509edca39336caf2a75022eb0c",
+    "unpacked": 180588544,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch15/BusGPS-ghana-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "GH"
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "file": "BusGPS-guatemala-20261227.tbv",
+    "bytes": 65167126,
+    "sha256": "26985209be7bfb9be7fc007b59bdcafbfd3720f54c930f1a773fa922bcb061de",
+    "unpacked": 167884800,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch15/BusGPS-guatemala-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "GT"
+  },
+  {
+    "id": "uganda",
+    "name": "Uganda",
+    "file": "BusGPS-uganda-20261227.tbv",
+    "bytes": 133411941,
+    "sha256": "4e50abfd7438b38aeca859346b897eee606fa7295943eb29741540a652a8ab60",
+    "unpacked": 319363072,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch15/BusGPS-uganda-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "UG"
   }
 ]
