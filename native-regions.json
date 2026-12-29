@@ -1203,5 +1203,18 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "NL"
+  },
+  {
+    "id": "utrecht",
+    "name": "Nederland · Utrecht",
+    "file": "BusGPS-utrecht-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch21/BusGPS-utrecht-20261227.tbv",
+    "sha256": "b5efec9c515242f45365129b1f5f1a665b0f635e6b4f7c3689245c35c733adaa",
+    "bytes": 33026720,
+    "unpacked": 101240832,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "NL"
   }
 ]
