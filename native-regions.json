@@ -769,4 +769,75 @@
     "planning_only": true,
     "audit_revision": "audit3"
   }
+,
+  {
+    "id": "jordan",
+    "name": "Jordan",
+    "file": "BusGPS-jordan-20261227.tbv",
+    "sha256": "7781d41fd64de5f73f4c34f28799c67044f4566b9d2dca8df7ce9114055afd4b",
+    "bytes": 35099471,
+    "unpacked": 96704512,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch12/BusGPS-jordan-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "JO",
+    "partial_coverage": false
+  },
+  {
+    "id": "corse",
+    "name": "France · Corse",
+    "file": "BusGPS-corse-20261227.tbv",
+    "sha256": "1ea18efaeeea767163ff1d5eccd2500c8524cf6ce335e5f18e4f3996f14c1b77",
+    "bytes": 16336796,
+    "unpacked": 44210176,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch12/BusGPS-corse-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "FR",
+    "partial_coverage": true
+  },
+  {
+    "id": "bremen",
+    "name": "Deutschland · Bremen",
+    "file": "BusGPS-bremen-20261227.tbv",
+    "sha256": "223b28ad64f9162f58c9c9fe0216ccb481c7a5d00322bd5b05f69d61a585ea0d",
+    "bytes": 12468021,
+    "unpacked": 42606592,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch12/BusGPS-bremen-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "DE",
+    "partial_coverage": true
+  },
+  {
+    "id": "berlin",
+    "name": "Deutschland · Berlin",
+    "file": "BusGPS-berlin-20261227.tbv",
+    "sha256": "c42a486e9daecc6c75084c43adf4c478dd90628ac4b4df184bb1107ba0be629c",
+    "bytes": 79534704,
+    "unpacked": 282068992,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch12/BusGPS-berlin-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "DE",
+    "partial_coverage": true
+  },
+  {
+    "id": "alsace",
+    "name": "France · Alsace",
+    "file": "BusGPS-alsace-20261227.tbv",
+    "sha256": "573e55148b9ee10f80110e53eb5360f0ba327562600d70f36c372762a211286d",
+    "bytes": 56265817,
+    "unpacked": 161976320,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch12/BusGPS-alsace-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "FR",
+    "partial_coverage": true
+  }
 ]
