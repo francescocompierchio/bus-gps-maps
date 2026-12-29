@@ -1138,5 +1138,57 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "BO"
+  },
+  {
+    "id": "azerbaijan",
+    "name": "Azerbaijan",
+    "file": "BusGPS-azerbaijan-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch19/BusGPS-azerbaijan-20261227.tbv",
+    "sha256": "64b91cf917523d7b93c505f835644888110792fdd51a54096e78a1e75399bf3f",
+    "bytes": 64616597,
+    "unpacked": 174852096,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "AZ"
+  },
+  {
+    "id": "kyrgyzstan",
+    "name": "Kyrgyzstan",
+    "file": "BusGPS-kyrgyzstan-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch19/BusGPS-kyrgyzstan-20261227.tbv",
+    "sha256": "adb6e98785a238e884a22dab50523b21008e77f397c3e4d352ee7e239ca12811",
+    "bytes": 30842657,
+    "unpacked": 82511872,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "KG"
+  },
+  {
+    "id": "uzbekistan",
+    "name": "Uzbekistan",
+    "file": "BusGPS-uzbekistan-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch19/BusGPS-uzbekistan-20261227.tbv",
+    "sha256": "e2ed8b67f81e65e412888179c3d8ea249770d5a471445c2e606dfe079d4cef12",
+    "bytes": 111346131,
+    "unpacked": 301934592,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "UZ"
+  },
+  {
+    "id": "nepal",
+    "name": "Nepal",
+    "file": "BusGPS-nepal-20261227.tbv",
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch19/BusGPS-nepal-20261227.tbv",
+    "sha256": "31481a1cccb518a424e3611e95760da4673d2efdbd5cf7dc5aae2ccb521cd885",
+    "bytes": 127554879,
+    "unpacked": 286932992,
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "NP"
   }
 ]
