@@ -904,5 +904,57 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "NI"
+  },
+  {
+    "id": "costa-rica",
+    "name": "Costa Rica",
+    "file": "BusGPS-costa-rica-20261227.tbv",
+    "bytes": 29955496,
+    "sha256": "43e4a0a2488151243a03e5eb441ce1b9efd632015b5d78ebba5e8f27594ad4a6",
+    "unpacked": 81176576,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch14/BusGPS-costa-rica-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "CR"
+  },
+  {
+    "id": "panama",
+    "name": "Panama",
+    "file": "BusGPS-panama-20261227.tbv",
+    "bytes": 22654340,
+    "sha256": "6efd65bf40f292612f5b35ffe550c7da445b4aaab185ac8ed4c25fea0237e71a",
+    "unpacked": 63774720,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch14/BusGPS-panama-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "PA"
+  },
+  {
+    "id": "botswana",
+    "name": "Botswana",
+    "file": "BusGPS-botswana-20261227.tbv",
+    "bytes": 44422533,
+    "sha256": "c63025b58ba9a58b86fdde6d2379cae7c62ad8dd79f642c59f00f4e0a91e3833",
+    "unpacked": 111718400,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch14/BusGPS-botswana-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "BW"
+  },
+  {
+    "id": "morocco",
+    "name": "Morocco",
+    "file": "BusGPS-morocco-20261227.tbv",
+    "bytes": 194562193,
+    "sha256": "f2a60a0beb8237fd883b20d8f1fb1a8785f682a331effe10941f8e6fffdd580c",
+    "unpacked": 470302720,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch14/BusGPS-morocco-20261227.tbv",
+    "published": true,
+    "source_date": "2026-12-27",
+    "planning_only": true,
+    "country_code": "MA"
   }
 ]
