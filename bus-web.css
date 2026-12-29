@@ -760,3 +760,27 @@ body.navigationMode .dockTitleGroup[role=button]:focus-visible{outline:2px solid
 body.navigationMode #destinationSearch input:not(:focus){text-overflow:ellipsis}
 @media(min-width:700px) and (max-height:520px){body.navigationMode .navigationWorkspace>#quickRoute{max-height:calc(100% - var(--trip-search-bottom,210px) - 17px);overflow-y:auto}}
 @media(max-width:699px) and (max-height:730px){body.navigationMode .tripExpanded .overviewTools{flex-direction:row;right:11px;top:calc(var(--trip-search-bottom,190px) + 6px)}}
+body.navigationMode .brand .brandName{color:white;display:block;font-weight:700;font-size:clamp(14px,4.2vw,18px);line-height:1.04;letter-spacing:-.6px}
+body.navigationMode .brand .brandName b{color:#71e4cc}
+body.navigationMode .brand small{display:block;color:#b8d2dc;font-size:10px;font-weight:500;letter-spacing:.3px;margin-top:3px}
+body.navigationMode .destinationSearch.tripSearchPanel{top:62px}
+body.navigationMode .head{padding:0 10px;gap:3px}
+body.navigationMode .head .mapBarButton{font-size:13px;padding:0 9px}
+body.navigationMode .head img{margin-right:5px}
+.navigationSettings .aboutApp{padding:12px;color:#23455a}
+.navigationSettings .aboutApp summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+@media(max-width:385px){body.navigationMode .head .mapBarButton{padding:0 6px;font-size:12px}body.navigationMode .head{padding:0 6px}}
+@media(max-width:360px){body.navigationMode .head .brand img{display:none}}
+body.navigationMode .hasUpgrade .brand .brandName{display:none}
+body.navigationMode .hasUpgrade .brand img{display:block}
+#coachPoints{position:absolute;inset:0;pointer-events:none}
+#coachPoints button,#north70{position:absolute;width:46px;height:46px;padding:0;display:grid;place-items:center;pointer-events:auto;background:none;border:0;transform:translate(-50%,-50%);box-shadow:none}
+#coachPoints span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid white;box-shadow:0 2px 6px #00263f50;font:bold 10px system-ui;color:white;background:#096560}
+#coachPoints .limit70 span{background:#fff;color:#b11e22;border:3px solid #ce232b;font-size:19px}
+#north70{left:12px;border-radius:50%;background:white;color:#bc2d2b;font:bold 19px/1 system-ui;box-shadow:var(--shade);z-index:2;align-content:center}
+#north70 b{font-size:11px;color:#192f45}
+#north70[hidden],#pointInfo[hidden]{display:none}
+#pointInfo{position:absolute;z-index:3;left:12px;right:72px;max-width:330px;display:flex;align-items:center;padding:11px 6px 11px 14px;font:13px/1.35 system-ui;color:#162e43;background:#fff;border-radius:16px;box-shadow:var(--shade);pointer-events:auto}
+#pointInfo strong{font-size:15px}
+#pointInfo button{margin-left:auto;background:#edf4f6;min-width:44px;min-height:44px;color:#183346;border:0;border-radius:50%;font-size:21px}
+@media(min-width:700px){#north70,#pointInfo{left:445px}}

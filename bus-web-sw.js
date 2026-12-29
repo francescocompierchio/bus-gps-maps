@@ -1,4 +1,4 @@
-const CACHE='busgps-web-19-cabina';const LAZY='italy-stop-index-20261226.json';const FILES=['web-limits19.js','bus-web.html','bus-web.css?v=19','bus-web-bridge.js?v=19','bus-web-app.js?v=19','bus-web-worker.js?v=19','bus-web.webmanifest?v=19','bus-web-icon-192.png?v=19','bus-web-icon-512.png?v=19','brand.svg?v=19','rete.svg','valhalla.js','valhalla.wasm'];
+const CACHE='busgps-web-20-drive';const LAZY='italy-stop-index-20261226.json';const FILES=['web-limits19.js','bus-web.html','bus-web.css?v=20','bus-web-bridge.js?v=20','bus-web-app.js?v=20','bus-web-worker.js?v=20','bus-web.webmanifest?v=20','bus-web-icon-192.png?v=20','bus-web-icon-512.png?v=20','brand.svg?v=20','rete.svg','valhalla.js','valhalla.wasm'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
  for(const file of FILES){
