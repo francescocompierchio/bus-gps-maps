@@ -51,7 +51,7 @@ async function writeRecord(dir,name,data){
  try{handle.truncate(0);let i=0;while(i<data.length){const n=handle.write(data.subarray(i),{at:i});if(n<=0)throw Error("No space available: "+name);i+=n}handle.flush()}finally{handle.close()}
 }
 function Fe(){try{P?.delete()}catch{}P=null,it=null;try{at?.close()}catch{}at=null}async function Ie(file){
- if(await It()){U("map",{installed:true});return}
+ if(await It()){U("map",{installed:true,sessionOnly:!!sessionMap});return}
  if(!file||file.size!==nt)throw Error("File inatteso: serve la mappa Italia ufficiale da 817.820.677 byte.");
  const quota=await navigator.storage.estimate?.();if(quota?.quota&&quota?.usage!=null&&quota.quota-quota.usage<PACKED_REQUIRED)throw Error("Spazio browser insufficiente: servono circa 1,25 GB liberi per la mappa compatta.");
  Fe();H=await re(true,true);try{await H.removeEntry(Et)}catch{}
@@ -70,7 +70,7 @@ function Fe(){try{P?.delete()}catch{}P=null,it=null;try{at?.close()}catch{}at=nu
     if(final){if(state.bytes!==state.expected.bytes||wt(state.sha.digest())!==state.expected.sha)throw Error("Integrità mappa non valida: "+entry.name);state.finished=true}
    };entry.start();
   });unzip.register(Zt);
-  const reader=file.stream().getReader();try{for(;;){checkStopped();const x=await reader.read();if(x.done)break;outer.update(x.value);total+=x.value.length;unzip.push(x.value,false);if(total-last>=4*1024*1024){last=total;U("progress",{message:"Installazione compatta mappa Italia…",done:total,total:nt,phase:"install"})}}unzip.push(new Uint8Array(0),true)}finally{reader.releaseLock()}
+  const reader=file.stream().getReader();try{for(;;){checkStopped();const x=await reader.read();if(x.done)break;outer.update(x.value);total+=x.value.length;unzip.push(x.value,false);if(total-last>=4*1024*1024){last=total;U("progress",{message:'Installazione Italia · blocco '+Math.min(16,Math.ceil(total/52428800))+'/16',done:total,total:nt,phase:"install"})}}unzip.push(new Uint8Array(0),true)}finally{reader.releaseLock()}
   if(total!==nt||wt(outer.digest())!==St||Object.values(states).some(v=>!v.finished))throw Error("Pacchetto cartografico non verificato");
   checkStopped();const index=states["tiles.tar"].sink.finish(),bytes=new TextEncoder().encode(JSON.stringify(index));
   if(bytes.length>200000)throw Error("Indice compatto eccessivo");
@@ -81,7 +81,27 @@ function Fe(){try{P?.delete()}catch{}P=null,it=null;try{at?.close()}catch{}at=nu
   packedIndex=index;
  }catch(e){failed=true;throw e}finally{for(const v of Object.values(states))try{v.handle.close()}catch{}if(failed)try{await Ft.removeEntry(PACKED_DIR,{recursive:true})}catch{}}
 }
-async function Be(){if(P)return P;if(!await It())throw Error("Importa prima la mappa Italia.");U("progress",{message:"Apertura motore cartografico\u2026",route:!0}),importScripts("valhalla.js"),it=await ValhallaModule({locateFile:n=>new URL(n,self.location.href).href,print:()=>{},printErr:()=>{}}),at=sessionMap?new BusGPSPackedTiles.PackedTileReader(sessionTileHandle(),sessionMap.index,te["tiles.tar"].bytes,tileHash):packedIndex?new BusGPSPackedTiles.PackedTileReader(await(await H.getFileHandle(PACKED_DATA)).createSyncAccessHandle(),packedIndex,te["tiles.tar"].bytes,tileHash):await(await H.getFileHandle("tiles.tar")).createSyncAccessHandle();let e=(n,s,u)=>at.read(n,{at:s}),t=VERIFIED_TILE_ENTRIES;if(t.length!==1580)throw Error("Indice tiling non corrispondente alla mappa verificata");Jt(it.FS,{entries:t,read:e});let r=Xt();r.service_limits.bus={...r.service_limits.auto},r.mjolnir.max_cache_size=(Number(navigator.deviceMemory)>=4?256:128)*1024*1024,r.mjolnir.lru_mem_cache_hard_control=!0,r.loki.use_connectivity=!1,r.mjolnir.admin="/admins.sqlite",r.mjolnir.timezone="/timezones.sqlite";for(let n of["admins.sqlite","timezones.sqlite"])it.FS.writeFile("/"+n,sessionMap?sessionMap.admin[n]:new Uint8Array(await(await(await H.getFileHandle(n)).getFile()).arrayBuffer()));return P=new it.ValhallaRouter(JSON.stringify(r)),P}var De=e=>e&&Number.isFinite(e.lat)&&Number.isFinite(e.lon)&&e.lat>=35.4&&e.lat<=47.2&&e.lon>=6.6&&e.lon<=18.7,Qt=(e,t)=>Math.hypot((e[0]-t.lat)*111195,(e[1]-t.lon)*111195*Math.cos(t.lat*Math.PI/180));function ke(e,t){return e.legs.length!==t.length-1?!1:e.legs.every((r,n)=>{let s=Yt(r.shape);return Qt(s[0],t[n])<=75&&Qt(s[s.length-1],t[n+1])<=75})}async function Ce(e){let t=[e.origin,...e.stops||[],e.destination].map(a=>({lat:a.lat,lon:a.lon}));if(t.length>20||!t.every(De))throw Error("Il motore web attuale copre soltanto la cartografia Italia importata.");let r=e.vehicle;if(!r||![r.height,r.width,r.length,r.gross].every(Number.isFinite)||r.gross<=0||r.height<=0||r.current&&r.current>r.gross)throw Error("Profilo del pullman non valido");let n=await Be(),s={use_highways:e.options?.avoidHighways===true?0:1,use_tolls:e.options?.avoidTolls===true?0:1,exclude_unpaved:!0,maneuver_penalty:30},u={...s,height:r.height/100,width:r.width/100,length:r.length/100,weight:r.gross/1e3,exclude_restricted:!0,use_truck_route:1},o=[];for(let a of["bus","truck"]){let l=a==="bus"?"truck":"bus",c=a==="bus"?"dimension_check":"bus_check",h={locations:t.map((i,f)=>({...i,type:f>0&&f<t.length-1?"break_through":"break"})),costing:a,costing_options:{[a]:a==="bus"?s:u},recostings:[{...a==="bus"?u:s,costing:l,name:c}],units:"kilometers",language:"it-IT"};e.departure&&(h.date_time={type:1,value:e.departure});try{U("progress",{message:"Calcolo candidato "+a+"…",route:!0});let i=JSON.parse(n.route(JSON.stringify(h))),f=i.trip?.summary;if(!f||!Number.isFinite(f["time_"+c]??(a==="truck"?f.time_bus:NaN))||!ke(i.trip,t)||e.options?.avoidTolls===true&&f.has_toll!==false||e.options?.avoidHighways===true&&f.has_highway!==false)continue;o.push({profile:a,same_path_dimension_check:a==="bus",same_path_bus_check:a==="truck",trip:i.trip});break}catch{}}return{web_preliminary:!0,navigation_enabled:!1,results:o,error:o.length?null:"Nessun percorso candidato con controllo incrociato. Seleziona un punto raggiungibile o una fermata."}}function multipartStream(files){if(!Array.isArray(files)||files.length!==16)throw Error("Servono tutte le 16 parti originali");const total=files.reduce((sum,f,i)=>{const expected=i===15?817820677-15*52428800:52428800;if(!f||f.size!==expected||typeof f.stream!=="function")throw Error("Parte cartografica non valida");return sum+f.size},0);return {size:total,stream(){let index=0,reader=null;return new ReadableStream({async pull(controller){for(;;){if(!reader){if(index>=files.length){controller.close();return}reader=files[index++].stream().getReader()}const chunk=await reader.read();if(chunk.done){reader.releaseLock();reader=null;continue}controller.enqueue(chunk.value);return}},async cancel(reason){if(reader){try{await reader.cancel(reason)}finally{reader.releaseLock();reader=null}}}})}}}// Fixed published map identity. Web remains a planning-only product.
+async function Be(){if(P)return P;if(!await It())throw Error("Importa prima la mappa Italia.");U("progress",{message:"Apertura motore cartografico\u2026",route:!0}),importScripts("valhalla.js"),it=await ValhallaModule({locateFile:n=>new URL(n,self.location.href).href,print:()=>{},printErr:()=>{}}),at=sessionMap?new BusGPSPackedTiles.PackedTileReader(sessionTileHandle(),sessionMap.index,te["tiles.tar"].bytes,tileHash):packedIndex?new BusGPSPackedTiles.PackedTileReader(await(await H.getFileHandle(PACKED_DATA)).createSyncAccessHandle(),packedIndex,te["tiles.tar"].bytes,tileHash):await(await H.getFileHandle("tiles.tar")).createSyncAccessHandle();let e=(n,s,u)=>at.read(n,{at:s}),t=VERIFIED_TILE_ENTRIES;if(t.length!==1580)throw Error("Indice tiling non corrispondente alla mappa verificata");Jt(it.FS,{entries:t,read:e});let r=Xt();r.service_limits.bus={...r.service_limits.auto},r.mjolnir.max_cache_size=(Number(navigator.deviceMemory)>=4?256:128)*1024*1024,r.mjolnir.lru_mem_cache_hard_control=!0,r.loki.use_connectivity=!1,r.mjolnir.admin="/admins.sqlite",r.mjolnir.timezone="/timezones.sqlite";for(let n of["admins.sqlite","timezones.sqlite"])it.FS.writeFile("/"+n,sessionMap?sessionMap.admin[n]:new Uint8Array(await(await(await H.getFileHandle(n)).getFile()).arrayBuffer()));return P=new it.ValhallaRouter(JSON.stringify(r)),P}var De=e=>e&&Number.isFinite(e.lat)&&Number.isFinite(e.lon)&&e.lat>=35.4&&e.lat<=47.2&&e.lon>=6.6&&e.lon<=18.7,Qt=(e,t)=>Math.hypot((e[0]-t.lat)*111195,(e[1]-t.lon)*111195*Math.cos(t.lat*Math.PI/180));function ke(e,t){return e.legs.length!==t.length-1?!1:e.legs.every((r,n)=>{let s=Yt(r.shape);return Qt(s[0],t[n])<=75&&Qt(s[s.length-1],t[n+1])<=75})}async function Ce(e){let t=[e.origin,...e.stops||[],e.destination].map(a=>({lat:a.lat,lon:a.lon}));if(t.length>20||!t.every(De))throw Error("Il motore web attuale copre soltanto la cartografia Italia importata.");let r=e.vehicle;if(!r||![r.height,r.width,r.length,r.gross].every(Number.isFinite)||r.gross<=0||r.height<=0||r.current&&r.current>r.gross)throw Error("Profilo del pullman non valido");let reasons=[],n=await Be(),s={use_highways:e.options?.avoidHighways===true?0:1,use_tolls:e.options?.avoidTolls===true?0:1,exclude_unpaved:!0,maneuver_penalty:30},u={...s,height:r.height/100,width:r.width/100,length:r.length/100,weight:r.gross/1e3,exclude_restricted:!0,use_truck_route:1},o=[];for(let a of["bus","truck"]){let l=a==="bus"?"truck":"bus",c=a==="bus"?"dimension_check":"bus_check",h={locations:t.map((i,f)=>({...i,type:f>0&&f<t.length-1?"break_through":"break"})),costing:a,costing_options:{[a]:a==="bus"?s:u},recostings:[{...a==="bus"?u:s,costing:l,name:c}],units:"kilometers",language:"it-IT"};e.departure&&(h.date_time={type:1,value:e.departure});try{U("progress",{message:"Calcolo candidato "+a+"…",route:!0});let i=JSON.parse(n.route(JSON.stringify(h))),f=i.trip?.summary;if(!f||!Number.isFinite(f["time_"+c]??(a==="truck"?f.time_bus:NaN))||!ke(i.trip,t)||e.options?.avoidTolls===true&&f.has_toll!==false||e.options?.avoidHighways===true&&f.has_highway!==false)continue;o.push({profile:a,same_path_dimension_check:a==="bus",same_path_bus_check:a==="truck",trip:i.trip});}catch(ex){reasons.push(a+": "+String(ex.message||ex).slice(0,125))}}if(o.length===2&&o[0].trip.legs.map(l=>l.shape).join()===o[1].trip.legs.map(l=>l.shape).join())o.pop();return{web_preliminary:!0,navigation_enabled:!1,results:o,error:o.length?null:"Nessun candidato con doppio controllo bus e ingombri. "+(e.options?.avoidTolls?"Pedaggi esclusi. ":"")+(e.options?.avoidHighways?"Autostrade escluse. ":"")+(reasons.length?reasons.join(" · "):"Verifica la fermata e le opzioni.")}}const partSHA=["f031446ca4e2a3e65847b3f503bdef32b2a219ec57826ec429796b94e2b94253", "239d1f811ff6523bb2de15cf34a41acadc6e539df4da44f43188bfba474f6579", "dc9c93e80ac64d25968014c5afe75033417ad2b81d3d242df9f439573fdc2fc4", "fffbcc63b9bdabbc8f0e6ddda975710ffd2d6e38253d3f383c1dfad0d4a3de85", "953c57a5a0a771cdc7fa4ce46f891f0bb38683de4004969fb05a19c74bd45fd5", "07405eaf706fa66dcdbbefaad2ee65d9f6d46af178ea53ba773ea3565d077f48", "1377efec7b086be76ac639af2d2bf8a4d371d85240a624e9953c68e147108277", "ed36b08a9833c585c46c372d49bb51da674bdacb4266707f294d0fdfe4ff23d3", "212c8fd03cf6e5f64a2619ca3282841f627fe09dd92776253c1afbc72f698e48", "d7a97e68663bfe9128546e03107233b9a8d1f14c68b64932f3bad3d5800e06f4", "f3107447d7c5cb2f168f83d9f67cf3eeabb0daf07bdfe1f426c7015d6f9235fb", "23df90099da4cdc57a2639ea21145004e85ebdf11b1bd6c669ad92a829e6fc91", "7f21e6e51fedd112fe1584129b548eb97bd2966d518c69b9bad1d4a0a62d6451", "f347fad416acf7228e8bda5397cd55cf733d62a6c1661bbecfbd42d22550096c", "e54783a0a4856bb3d7764bf3460d134c8124f8e379e4d6b8142a8fcaefcae3ce", "daebea848d6030a3615341b4565bd7c715979f3d790ca57aab423c449ee972c7"];
+function multipartStream(files){
+ if(files.length!==16)throw Error('Servono tutte le 16 parti.');
+ files.forEach((f,i)=>{if(f.size!==(i===15?nt-15*52428800:52428800))throw Error('Parte '+(i+1)+' errata. Riscarica il file.')});
+ return {size:nt,stream(){let i=0,reader=null,hash;
+ return new ReadableStream({async pull(controller){
+  while(i<16){
+   checkStopped();
+   if(!reader){reader=files[i].stream().getReader();hash=Mt.create();}
+   let chunk;
+   try{chunk=await reader.read()}catch(e){throw Error('Impossibile leggere '+files[i].name+'. Salva il file sul dispositivo e riprova.')}
+   if(!chunk.done){hash.update(chunk.value);controller.enqueue(chunk.value);return}
+   reader.releaseLock();reader=null;
+   if(wt(hash.digest())!==partSHA[i])throw Error('Parte '+(i+1)+'/16 danneggiata o scambiata. Riscarica '+files[i].name+' e riprova.');
+   transferProgress('Parte '+(i+1)+'/16 verificata',Math.min(nt,(i+1)*52428800),nt,phase);
+   i++;
+  }
+  controller.close();
+ },async cancel(){if(reader)await reader.cancel()}})}}
+}
+// Fixed published map identity. Web remains a planning-only product.
 // A remote host must allow CORS for in-page fetching; no opaque responses,
 // proxying or cross-origin security bypass. The manual .tbv is the fallback.
 const AUTO_URL='https://github.com/francescocompierchio/bus-gps-maps/releases/download/italy-20261226/BusGPS-Italy-20261226.tbv';
@@ -100,7 +120,7 @@ async function verifiedFile(file){
  phase='verify';let hash=Mt.create(),done=0,last=0;
  const reader=file.stream().getReader();
  try{
-  for(;;){checkStopped();let chunk=await reader.read();if(chunk.done)break;hash.update(chunk.value);done+=chunk.value.byteLength;if(done>nt)throw Error('Dimensione archivio inattesa');if(done-last>=8*1024*1024){last=done;transferProgress('Verifica integrità archivio Italia…',done,nt,'verify')}}
+  for(;;){checkStopped();let chunk=await reader.read();if(chunk.done)break;hash.update(chunk.value);done+=chunk.value.byteLength;if(done>nt)throw Error('Dimensione archivio inattesa');if(done-last>=8*1024*1024){last=done;transferProgress('Verifica Italia · blocco '+Math.min(16,Math.ceil(done/52428800))+'/16',done,nt,'verify')}}
   checkStopped();if(done!==nt||wt(hash.digest())!==St)throw Error('Archivio Italia non autentico: checksum o dimensione non corrispondenti.');
  }finally{try{await reader.cancel()}catch{}reader.releaseLock()}
 }
@@ -120,7 +140,7 @@ async function autoDownload(){
    handle=await fh.createSyncAccessHandle();if(handle.getSize()!==size)handle.truncate(size);
    transferProgress(size?'Ripresa download mappa Italia…':'Download mappa Italia…',size,nt,'download',{partialBytes:size});
    let response;
-   try{response=await fetch(AUTO_URL,{credentials:'omit',cache:'no-store',signal:transferAbort.signal,headers:size?{'Range':'bytes='+size+'-'}:{}})}catch(e){checkStopped();const err=Error('Download diretto non disponibile da questo server o connessione. Riprova oppure scarica il pacchetto ufficiale e usa Importa mappa.');err.fallback=true;throw err}
+   try{response=await fetchArchive19({credentials:'omit',cache:'no-store',signal:transferAbort.signal,headers:size?{'Range':'bytes='+size+'-'}:{}})}catch(e){checkStopped();const err=Error('Download diretto non disponibile da questo server o connessione. Riprova oppure scarica il pacchetto ufficiale e usa Importa mappa.');err.fallback=true;throw err}
    checkStopped();
    if(response.status===206){const range=/^bytes (\d+)-(\d+)\/(\d+)$/.exec(response.headers.get('Content-Range')||'');if(!range||+range[1]!==size||+range[2]!==nt-1||+range[3]!==nt){const err=Error('Il server non permette una ripresa verificabile. Conservati i dati parziali; usa il file ufficiale se la ripresa non riesce.');err.fallback=true;throw err}}
    else if(response.status===200){if(size){size=0;last=0;handle.truncate(0);transferProgress('Il server non supporta la ripresa: nuovo download…',0,nt,'download',{partialBytes:0})}}
@@ -153,10 +173,10 @@ async function runWorkerMessage(t){
  zt=!0;stopMode='';phase=t.kind;
  try{
   if(t.kind==='check'){const installed=await It();U('map',{installed,partialBytes:installed?0:await partialSize(),sessionOnly:!!sessionMap});}
-  else if(t.kind==='install'){if(await It()){U('map',{installed:true,partialBytes:0});return};await installVerified(t.parts?multipartStream(t.parts):t.file);await removePartial();U('map',{installed:true,partialBytes:0});}
+  else if(t.kind==='install'){if(sessionMap)throw Error('Riapri la pagina per installare la mappa permanente al posto di quella temporanea.');if(await It()){U('map',{installed:true,partialBytes:0});return};if(t.parts){phase="install";await Ie(multipartStream(t.parts))}else await installVerified(t.file);await removePartial();U('map',{installed:true,partialBytes:0});}
   else if(t.kind==='installSession')await openSessionMap(t.file||new Blob(t.parts));
   else if(t.kind==='download')await autoDownload();
-  else if(t.kind==='route'){let result=await Ce(t.request);U('route',{id:t.request.requestId,data:result});}
+  else if(t.kind==='route'){let result=audit19(await Ce(t.request),t.request);U('route',{id:t.request.requestId,data:result});}
  }catch(e){
   const message=String(e?.message||e).slice(0,320);
   if(t.kind==='route')U('route',{id:t.request.requestId,data:{web_preliminary:true,navigation_enabled:false,results:[],error:message}});
@@ -164,7 +184,58 @@ async function runWorkerMessage(t){
   else {let facts={};try{const q=await navigator.storage.estimate();if(Number.isFinite(q.quota)&&Number.isFinite(q.usage))facts.freeBytes=Math.max(0,q.quota-q.usage);}catch{}U('error',{message,operationPhase:phase,errorName:String(e?.name||'Error'),partialBytes:await partialSize(),fallback:!!e.fallback,...facts});}
  }finally{phase='';stopMode='';zt=!1;transferAbort=null;if(queued){const next=queued;queued=null;await runWorkerMessage(next);}}
 }
+function audit19(result,req){
+ if(!result.results?.length)return result;
+ if(!self.busLimits19)importScripts('web-limits19.js');
+ const rejects=[],v=req.vehicle;
+ result.results=result.results.filter(row=>{
+  const hits=[],blocks=[],dim={maxheight:v.height/100+.1,'maxheight:physical':v.height/100+.1,maxwidth:v.width/100,'maxwidth:physical':v.width/100+.2,maxlength:v.length/100,maxweight:v.gross/1000};
+  function inspectPoint19(y,x){
+    for(const [id,tags] of self.busLimits19[y+','+x]||[]){
+     for(const [key,val] of Object.entries(tags)){
+      const n=/^\d+([.,]\d+)?$/.test(val)?Number(val.replace(',','.')):NaN;
+      const item=key+'='+val+' · OSM '+id;
+      if((dim[key]>n+1e-7)||(['bus','coach','tourist_bus'].includes(key)&&val==='no'))blocks.push(item);
+      else hits.push(item);
+     }
+    }
+  }
+  for(const stop of [req.origin,...(req.stops||[]),req.destination])if(stop)inspectPoint19(Math.round(stop.lat*1e6),Math.round(stop.lon*1e6));
+  let seconds=0;
+  for(const leg of row.trip.legs){
+   const s=leg.shape;let i=0,x=0,y=0;
+   function delta(){let n=0,k=0,c;do{if(i>=s.length||k>30)throw Error('Geometria da verificare');c=s.charCodeAt(i++)-63;n|=(c&31)<<k;k+=5}while(c>=32);return n&1?~(n>>1):n>>1}
+   while(i<s.length){
+    y+=delta();x+=delta();
+    inspectPoint19(y,x);
+   }
+   for(const m of leg.maneuvers){
+    const road=(m.street_names||[]).join(' ');
+    const cap=/\bA\s?\d/i.test(road)?90:/\b(SS|RA)\s?\d/i.test(road)?70:45;
+    seconds+=Math.max(m.time,m.length*3600/cap);
+   }
+  }
+  if(blocks.length){rejects.push(...blocks);return false}
+  row.review19={minutes:Math.ceil(Math.max(seconds,row.trip.summary.time)/60),hits:[...new Set(hits)]};
+  return true;
+ });
+ result.excluded19=[...new Set(rejects)];
+ if(!result.results.length&&rejects.length)result.error='Tracciati esclusi per limite o margine insufficiente · '+result.excluded19.join(' · ')+'. Cambia accesso o tappa.';
+ return result;
+}
+async function fetchArchive19(opts){
+ let direct;
+ try{direct=await fetch(AUTO_URL,opts);if(direct.ok)return direct}catch(e){checkStopped()}
+ const api='https://api.github.com/repos/francescocompierchio/bus-gps-maps/releases/';
+ const meta=await fetch(api+'tags/italy-20261226',{...opts,headers:{Accept:'application/vnd.github+json'}});
+ if(!meta.ok)return direct||meta;
+ const asset=(await meta.json()).assets.find(a=>a.name==='BusGPS-Italy-20261226.tbv'&&a.size===nt&&Number.isSafeInteger(a.id));
+ if(!asset)throw Error('Pacchetto Italia assente dal catalogo');
+ return fetch(api+'assets/'+asset.id,{...opts,headers:{...opts.headers,Accept:'application/octet-stream'}});
+}
+
 self.onmessage=e=>{runWorkerMessage(e.data||{}).catch(err=>U('error',{message:String(err?.message||err).slice(0,320)}))};
 
 })();
 /*! noble-hashes - MIT License (c) 2022 Paul Miller (paulmillr.com) */
+

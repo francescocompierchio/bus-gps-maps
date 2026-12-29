@@ -413,3 +413,350 @@ body.booting .bootStatus{display:block;position:fixed;top:50%;left:5%;right:5%;t
 @media(max-width:699px){.navigationMode .tripExpanded .overviewTools{top:calc(var(--trip-search-bottom,190px) + 7px);bottom:auto}.navigationMode .destinationSearch{right:12px;left:12px}}
 .routePerspectiveScale::before{content:"";display:block;width:70px;height:2px;background:#153b80;margin:2px 0;border-radius:1px}
 .routePerspectiveScale{max-width:min(245px,calc(100% - 90px));line-height:1.28;overflow-wrap:anywhere}
+
+.routeLiveSpeed{font-size:1.45rem;font-weight:800;line-height:1.3;color:#fff;font-variant-numeric:tabular-nums}
+.routeVoiceNotice{font-size:.9rem;font-weight:700;color:#fff0ac}
+
+.alternateStops .alternatePair{border:2px solid #195ab5;color:#11438e;background:#e6f1ff;white-space:normal;height:auto;padding:14px;text-align:left;overflow-wrap:anywhere;line-height:1.35}
+.routePerspectiveScale{max-width:min(66vw,315px);line-height:1.25}
+@media (max-height:620px) and (max-width:799px){.routePerspectiveTop{padding:9px 48px 9px 12px}.routePerspectiveFooter{padding:7px 10px}.routePerspectiveInstruction{font-size:.98rem}.routeLiveSpeed{font-size:1.1rem}.routeCreatorSignature{display:none}.routePerspectiveWarning{font-size:.8rem;margin:0}}
+.mapAppearance{display:flex;align-items:center;justify-content:space-between;font-size:.95rem;gap:12px;padding:8px 0}
+.mapAppearance select{max-width:60%;min-height:48px;font-size:1rem}
+.routePerspectiveClose{width:46px;height:46px}
+.routePerspectiveInstruction,.routePerspectiveWarning{overflow-wrap:anywhere}
+.routePerspective.moving .routePerspectiveToggle:disabled,.routePerspectiveMapTools.smallSpace .routePerspectiveToggle:nth-child(2),.routePerspectiveMapTools.smallSpace .routePerspectiveToggle:nth-child(3){display:none}
+.routePerspective.liveTrip .routePerspectiveDistance{font-size:clamp(1.7rem,6.8vw,2.4rem)}
+.routePerspective.liveTrip .routePerspectiveWarning{font-size:.92rem;line-height:1.26;margin:0}
+.routePerspective.liveTrip .routePerspectiveInstruction{font-size:clamp(1.1rem,4.1vw,1.35rem)}
+.routePerspective.nightMap{background:#101e2b;color:#f1f5fa}
+.nightMap .routePerspectiveTop{background:#153450;box-shadow:0 0 0 1px #477295}
+.nightMap .routePerspectiveFooter,.nightMap .routePerspectiveToggle,.nightMap .routePerspectiveScale,.nightMap .routePerspectiveClose,.nightMap .routePerspectiveControls button{background:#192e40;color:#eff8ff;border-color:#516982}
+.nightMap .routePerspectiveMetric span,.nightMap .routePerspectiveCredit,.nightMap .routePerspectiveCameraNote{color:#bfd2e3}
+.nightMap .routePerspectiveToggle[aria-pressed=true],.nightMap .routePerspectiveStart{background:#1b5b95;color:white}
+.nightMap .routePerspectiveWarning{background:#493517;color:#ffdd9c}
+@media(min-width:580px) and (max-height:540px){
+.routePerspectiveTop,.routePerspectiveFooter{left:8px;right:auto;top:8px;width:min(42vw,366px);gap:4px;padding:8px 54px 8px 12px}
+.routePerspectiveFooter{top:auto;bottom:8px;padding:9px;max-height:57vh;overflow:auto}
+.routePerspectiveTop{max-height:39vh;overflow:auto}
+.routePerspective .routePerspectiveScale{left:min(45vw,392px)}
+.routePerspectiveCredit,.routeCreatorSignature,.routePerspective.liveTrip .routePerspectiveCameraNote{display:none}
+.routePerspective.liveTrip .routePerspectiveWarning{font-size:.82rem}
+.routePerspective.liveTrip .routePerspectiveInstruction{font-size:1rem}
+.routePerspective.liveTrip .routePerspectiveDistance{font-size:1.28rem}
+.routePerspective .routeLiveSpeed{font-size:1.1rem}
+}
+
+/* Keep each ETA, distance and duration within its own column in landscape. */
+.routePerspectiveData{grid-template-columns:1.13fr 1.08fr .79fr;column-gap:6px;align-items:start}
+.routePerspectiveMetric{grid-template-columns:minmax(0,1fr)}
+.routePerspectiveMetric strong{white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+.routePerspectiveMetric span{overflow-wrap:anywhere}
+@media(min-width:580px) and (max-height:540px){
+ .routePerspectiveMetric strong{font-size:clamp(.875rem,2.1vw,1.1rem)}
+ .routePerspectiveMetric span{font-size:.64rem;line-height:1.1}
+ .routePerspectiveWarning{font-size:.8rem;line-height:1.2}
+}
+/* Coach specifications and road reference */
+#vehicleForm .coachPane{border:1px solid #c7d9e8;border-radius:20px;padding:14px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;background:#f4f8fc;color:#163352;margin:12px 0}
+#vehicleForm .coachPane [hidden]{display:none!important}
+#vehicleForm .coachPane :is(select,input){min-width:0;max-width:100%;width:100%;font-size:16px;text-overflow:ellipsis}
+#vehicleForm .coachPane :is(h3,p,label){margin:0}
+#vehicleForm .coachPane small,#modelInfo{font-size:14px;line-height:1.45}
+#modelInfo{background:#e2eefc;padding:12px;border-radius:14px}
+#modelInfo strong,#refScope{display:block;font-size:16px;margin:2px 0 6px}
+.coachPane a{display:inline-block;color:#0752a9;font-weight:650;margin:5px 16px 0 0;padding:7px 0;text-decoration:underline}
+.coachFallback summary{font-weight:600;cursor:pointer;padding:12px 0}
+#vehicleForm label.equipCheck{display:flex;align-items:center;gap:12px;min-height:44px}
+#vehicleForm .equipCheck input{width:24px;height:24px;min-width:24px;min-height:24px;accent-color:#1656b9}
+#outfitFields{display:grid;gap:10px}
+.measureLine{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:4px;padding:7px 0;font-size:14px;font-variant-numeric:tabular-nums;border-bottom:1px solid #c7d9e8;align-items:center}
+.measureLine span:not(:first-child){text-align:right}
+.measureLine.refHeader{font-weight:700;padding-bottom:4px}
+.coachPane .excess{color:#912c12;background:#ffe8de;border-radius:8px;font-weight:650;padding:7px}
+@media(prefers-color-scheme:dark){
+ #vehicleForm .coachPane{background:#172634;color:#ebf3ff;border-color:#516b81}
+ #modelInfo{background:#223c56}.coachPane a{color:#93c7ff}
+ #vehicleForm .coachPane label{color:#ebf3ff}
+}
+
+.terminalReview{padding:14px;border:1px solid #accde7;background:#f4f9ff;color:#113f6a;border-radius:18px}
+.terminalReview strong{font-size:1.04rem;line-height:1.32}
+.terminalReview p{margin:8px 0;line-height:1.4;color:#244566}
+.terminalReview .button{width:100%;margin-top:5px}
+.routePerspective:not(.liveTrip) .routePerspectiveFooter{max-height:55vh;overflow-y:auto;overscroll-behavior:contain}
+.routePerspective:not(.liveTrip) .routePerspectiveWarning{line-height:1.28;margin:0}
+.coachRoadCheck{overflow-wrap:anywhere}
+.coachRoadCheck p{margin:5px 0}
+.coachRoadCheck a{display:inline-block;padding:8px 0;color:inherit;text-decoration:underline}
+dialog.roadTrial{background:#fff;color:#152842;width:min(92vw,425px);border:0;border-radius:22px;padding:22px;max-height:90vh;overflow:auto;line-height:1.45}
+dialog.roadTrial::backdrop{background:#071526b8}
+.roadTrial h2{margin:0 0 12px;font-size:1.32rem}
+.roadTrial p,.roadStats p{font-size:.96rem;line-height:1.42;margin:10px 0}
+.roadTrial small,.roadStats small{display:block;color:#465873;font-weight:650;line-height:1.35}
+.roadTrial button,.roadStats button,#openRoadTest{display:block;width:100%;margin-top:12px;min-height:48px}
+.roadStats{padding:10px 0;overflow-wrap:anywhere}
+.routeSpeedRow:not([hidden]){display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap}
+.routeSpeedRow[hidden],.routeSpeedRow .signalSuspect[hidden]{display:none}
+.routeSpeedRow .signalSuspect,.roadTrial .roadGps.signalSuspect{background:#ffdf8a;color:#402900;border:1px solid #ffc342;border-radius:9px;padding:4px 9px;font-weight:800;line-height:1.16}
+.routeSpeedRow .signalSuspect{font-size:.92rem;white-space:nowrap}
+.roadGps{display:block;font-size:1.65rem;line-height:1.22;color:#154784;margin:18px 0}
+.routePerspective .roadProbe{min-height:43px;padding:8px 12px;width:100%;font-size:.92rem}
+.routePerspective .roadProbe[hidden]{display:none}
+
+/* Coach questions are confined to the stationary route preview. */
+.pilotLaunch,.coachPilot button,.coachPilot input{font:inherit;min-height:44px;border:0;border-radius:14px;cursor:pointer;line-height:1.15;box-sizing:border-box}
+.pilotLaunch{position:absolute;z-index:3;left:12px;top:30%;font-size:15px;font-weight:750;background:#fff;color:#123878;box-shadow:0 2px 9px #0e2e5636;border:1px solid #d6e2f2;padding:0 14px}
+.pilotLaunch:before{content:'✦';color:#1461c2;margin-right:6px}
+.pilotLaunch[hidden],.coachPilot [hidden],.liveTrip .pilotLaunch{display:none!important}
+.pilotLaunch.pilotCompact{top:8px!important;left:auto!important;right:60px}
+.coachPilot{--paper:#fff;--ink:#122944;--accent:#134f9b;--panel:#edf4fc;--soft:#465e77;--notice:#fff0d6;--alert:#713900;
+ width:min(460px,calc(100vw - 20px));max-width:100%;max-height:min(92vh,780px);padding:0;margin:auto;overflow:hidden;border:none;border-radius:23px;background:var(--paper);color:var(--ink);box-shadow:0 14px 42px #04142244;box-sizing:border-box;font:normal 16px/1.35 system-ui,sans-serif;text-align:left;overflow-wrap:anywhere}
+.nightMap .coachPilot{--paper:#102437;--ink:#edf5ff;--accent:#a3ceff;--panel:#203c58;--soft:#c4d6eb;--notice:#513516;--alert:#ffe1b3}
+.coachPilot[open]{display:flex;flex-direction:column}
+.coachPilot::backdrop{background:#061a35a6}
+.pilotHead{position:relative;padding:16px 58px 15px 18px;background:#123d78;color:white;flex:none}
+.pilotHead h2{color:inherit;font-size:21px;letter-spacing:-.4px;margin:2px 0 4px;line-height:1.2}
+.pilotKicker{font-size:11px;font-weight:750;color:#c2dfff;letter-spacing:1.1px}
+.pilotProfile{font-size:13px;font-weight:550;font-variant-numeric:tabular-nums}
+.pilotBody{overflow:auto;overscroll-behavior:contain;padding:14px 15px 18px;min-height:0}
+.coachPilot button{font-weight:690;font-size:14px;padding:7px;background:var(--panel);color:var(--accent)}
+.coachPilot .pilotClose{position:absolute;right:12px;top:14px;width:44px;background:#ffffff20;font-size:28px;color:white;border-radius:50%}
+.pilotBanner,.pilotCaution{background:var(--notice);color:var(--alert);font-size:14px;font-weight:700;border-radius:12px;padding:10px 12px}
+.pilotChoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.pilotChoices button:first-child{grid-column:span 2}
+.pilotChoices [aria-pressed=true],.coachPilot .pilotForm button{background:#165ab1;color:white}
+.coachPilot .pilotMic{width:100%;margin-top:10px;color:#fff;background:#00695e;font-size:16px}
+.pilotAnswer{padding:4px 2px 0}
+.pilotAnswer strong,.pilotSources strong{display:block;color:var(--ink);font-size:17px;margin:4px 0}
+.pilotBody p{margin:0;padding:8px 0;line-height:1.34;font-size:15px;color:var(--ink)}
+.pilotAnswer p+p{border-top:1px solid #738aa630}
+.pilotAnswer p.pilotCaution{padding:10px;margin-top:8px;color:var(--alert);font-size:14px}
+.pilotBody .pilotHelp,.pilotBody .pilotFoot,.pilotSources small{font-size:13px;color:var(--soft)}
+.pilotStatus:empty{display:none}
+.pilotForm{display:flex;gap:6px;margin:12px 0}
+.pilotForm input{min-width:0;width:100%;font-size:16px;padding:10px;background:var(--paper);color:var(--ink);border:1px solid #96abc5;cursor:text}
+.pilotForm button{min-width:72px}
+.pilotSources summary{font-weight:700;color:var(--accent);padding:12px 0;cursor:pointer}
+@media(max-height:500px){.pilotHead{padding:10px 60px 10px 14px}.pilotKicker{display:none}.pilotHead h2{font-size:18px}}
+
+/* Keep the update control inside the existing toolbar. No added row or overlay. */
+.navigationMode #appUpgrade{box-sizing:border-box;min-height:44px;background:transparent;color:#075e48;position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:3px;border:0;padding:0 10px;cursor:pointer;font:700 13px/1 system-ui,sans-serif;white-space:nowrap}
+.navigationMode #appUpgrade[hidden]{display:none}
+.navigationMode #appUpgrade::before{content:"";position:absolute;inset:5px 0;z-index:-1;background:#dcf6ec;border:1px solid #bee8db;border-radius:20px}
+.navigationMode #appUpgrade span:first-child{font-size:17px;font-weight:800}
+.navigationMode #appUpgrade:disabled{opacity:1;color:#405976;cursor:default}
+.navigationMode #appUpgrade:disabled::before{background:#edf3fa;border-color:#dfe9f3}
+.navigationMode #appUpgrade:focus-visible{outline:2px solid #1858b6;border-radius:16px}
+.navigationMode .hasUpgrade .mapDownloadButton.needsMap{font-size:0}
+.navigationMode .hasUpgrade .mapDownloadButton.needsMap:after{font-size:13px;content:"Mappe"}
+@media(max-width:418px){
+ .navigationMode .head.hasUpgrade{gap:4px;padding:0 8px}
+ .navigationMode .hasUpgrade .mapActionBar{gap:4px}
+ .navigationMode .hasUpgrade .mapBarButton{padding:0 8px;font-size:12px}
+ .navigationMode .hasUpgrade #appUpgrade{padding:0 8px;font-size:12px}
+ .navigationMode .hasUpgrade .brand{font-size:1rem}
+ .navigationMode .hasUpgrade .brand img{width:26px;height:26px;margin-right:4px}
+}
+@media(max-width:356px){
+ .navigationMode .hasUpgrade .brand{font-size:0;letter-spacing:0}
+ .navigationMode .hasUpgrade .brand img{width:29px;height:29px}
+ .navigationMode .hasUpgrade .mapBarButton{padding:0 6px}
+}
+@media(max-width:405px){
+ .navigationMode .quickRoute.compact .dockHeading{gap:7px}
+ .navigationMode .quickRoute.compact .dockToggle{padding:0 12px;font-size:.88rem}
+ .navigationMode .quickRoute.compact .dockTitleGroup h2{font-size:1.04rem}
+ .navigationMode .quickRoute.compact .dockSubtitle{font-size:.71rem}
+}
+@media(max-width:349px){
+ .navigationMode .quickRoute.compact .dockToggle{padding:0 9px;font-size:.81rem}
+ .navigationMode .quickRoute.compact .dockTitleGroup h2{font-size:.96rem}
+}
+
+/* Search and journey controls share the same touch geometry. */
+.navigationMode .destinationSearch.tripSearchPanel{gap:0;padding:4px 7px;box-shadow:0 3px 14px #14395d20;max-height:56vh}
+#destinationSearch.tripSearchPanel #cityEndFinder,#destinationSearch.tripSearchPanel .tripOrigin{background:white;border-radius:0}
+#destinationSearch.tripSearchPanel #cityEndFinder{border-top:1px solid #e6eaef}
+#destinationSearch.tripSearchPanel label{position:relative;display:flex;gap:0;background:transparent;padding:0 0 0 26px;align-items:center;min-height:48px}
+#destinationSearch.tripSearchPanel label:before{content:"";position:absolute;left:8px;top:17px;width:13px;height:13px;box-sizing:border-box;border:3px solid #2369df;border-radius:100%;background:white}
+#destinationSearch.tripSearchPanel label:after{display:none}
+#destinationSearch.tripSearchPanel #cityEndFinder label:before{background:#e7453e;border:0;transform:rotate(-45deg);border-radius:100% 100% 100% 0;top:16px;width:14px;height:14px}
+#destinationSearch.tripSearchPanel #cityEndFinder label:after{display:block;position:absolute;content:"";width:5px;height:5px;left:12.5px;top:20.5px;border-radius:100%;background:white}
+#destinationSearch.tripSearchPanel input:is(#cityFromQuery,#cityToQuery){margin:0;flex:1;min-width:0;font-size:16px;background:transparent;border:0;box-shadow:none;padding:0 4px 0 7px;font-weight:550;letter-spacing:-.3px}
+#destinationSearch.tripSearchPanel input::placeholder{color:#53677d;opacity:1;font-weight:500}
+#destinationSearch.tripSearchPanel :is(.dictatePlace,#pickDestination,#quickGps){position:static;transform:none;width:44px;height:44px;min-width:44px;display:grid;place-items:center;flex:none;border:0;margin:0;padding:0;box-shadow:none;border-radius:50%;background:#fff;font-size:0;color:#465c77;cursor:pointer}
+#destinationSearch.tripSearchPanel :is(#quickGps,#pickDestination){background:#edf4ff center no-repeat}
+#destinationSearch.tripSearchPanel #quickGps{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%23165ac0' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='8'/%3E%3Cpath d='M12 1v3m0 16v3M1 12h3m16 0h3'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%23165ac0'/%3E%3C/svg%3E")}
+#destinationSearch.tripSearchPanel #pickDestination{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%23165ac0' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zm6-2v16m6-14v16'/%3E%3C/svg%3E")}
+#destinationSearch .fieldSearchStatus:not(:empty){padding:2px 6px 6px;line-height:1.26}
+#destinationSearch .lookupWorld{background:#eaf3ff;color:#075bc3;border:none;min-height:44px;border-radius:12px;width:100%;font-size:14px;font-weight:650;margin:3px 0}
+#destinationSearch.tripSearchPanel button.listening{background:#0b62c8;color:white}
+#destinationSearch .placePick{background:#fff;border:0;border-bottom:1px solid #e8edf2;border-radius:0;padding:10px 6px}
+#destinationSearch .placePick b{color:#17273a;font-size:15px}
+#destinationSearch .placePick small{font-size:13px;color:#51697d}
+#destinationSearch .directPlaceResults{max-height:29vh}
+.navigationMode .head,.navigationMode .navigationWorkspace>.quickRoute{box-shadow:0 2px 14px #12345120}
+.navigationMode .mapBarButton{background:#eef4fd;color:#134889}
+.navigationMode .quickRoute .dockToggle,.navigationMode #nativePlan{background:#1061cf;color:#fff;border-radius:28px;box-shadow:0 2px 6px #1849a633}
+.navigationMode .quickRoute:not(.compact) .dockToggle{background:#ecf3ff;color:#1759ad;box-shadow:none}
+.routeRetries{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.routeRetries .launchLocked{grid-column:1/-1}
+.routeRetries button,.whyLocked,.roadProbe{border:0;background:#e9f2ff;color:#0b55b4;border-radius:22px;min-height:44px;padding:7px 10px;font-size:14px;font-weight:650}
+.routePerspective .routePerspectiveTop{border-radius:24px;padding:14px 61px 13px 18px;gap:5px;box-shadow:0 4px 16px #15304b35;background:#153c5c}
+.routePerspective .routePerspectiveClose{background:#ffffff20;color:white;border:1px solid #ffffff38;top:12px;right:11px;width:44px;height:44px}
+.routePerspective .routePerspectiveBadge{font-size:11px;font-weight:720;letter-spacing:.065em;color:#d0f4ff}
+.routePerspective .routeCreatorSignature{font-size:11px;opacity:.86;color:white;font-weight:500}
+.routePerspective .routePerspectiveDistance{letter-spacing:-.025em;font-size:clamp(22px,6.2vw,34px);line-height:1.09}
+.routePerspective .routePerspectiveInstruction{font-size:clamp(16px,4vw,24px);line-height:1.22}
+.routePerspective.liveTrip .routePerspectiveTop{background:#006854}
+.routePerspective.liveTrip .routePerspectiveBadge{color:#cbfdf2}
+.routePerspective.liveTrip .routePerspectiveDistance{font-size:clamp(30px,8.5vw,46px);margin:2px 0}
+.routePerspective.liveTrip .routePerspectiveInstruction{font-size:clamp(19px,5vw,26px);font-weight:600}
+.routePerspective.liveTrip .routeSpeedRow{position:absolute;top:calc(100% + 10px);left:0;gap:6px;flex-wrap:wrap;align-items:center;max-width:70%}
+.routePerspective.liveTrip .routeLiveSpeed{background:white;color:#182f42;font-size:21px;padding:8px 14px;border:2px solid #fff;box-shadow:0 2px 10px #123c5930;border-radius:22px;letter-spacing:-.5px}
+.routePerspective .routePerspectiveFooter{gap:8px;padding:13px 14px 10px;box-shadow:0 3px 20px #142b4830;border-radius:25px}
+.routePerspective:not(.nightMap) .routePerspectiveMetric strong{font-size:clamp(16px,4.7vw,22px);font-weight:730;color:#182f42;letter-spacing:-.45px}
+.routePerspective:not(.nightMap) .routePerspectiveTime{color:#00765c!important}
+.routePerspective .routePerspectiveMetric span{font-size:11px}
+.routePerspective .routePerspectiveData{padding:3px 0;align-items:center}
+.routePerspective .routePerspectiveMetric+.routePerspectiveMetric{border-left:1px solid #b1c2cf66}
+.routePerspective:not(.nightMap) .routePerspectiveWarning{background:#fff4db;color:#724108;font-weight:600;line-height:1.32;padding:9px 12px;border-radius:13px}
+.routePerspective .routePerspectiveFooter .roadProbe,.routePerspective .whyLocked{min-height:44px;font-size:13px;padding:5px 8px;line-height:1.15;background:#ebf3ff;color:#1054ad;border:none;border-radius:22px}
+.routePerspective .routePerspectiveStart,.launchLocked,.routeRetries .launchLocked{width:100%;border-radius:28px;font-size:16px;font-weight:680;min-height:46px;padding:9px 10px;display:flex;align-items:center;justify-content:center;gap:9px}
+.routePerspective .routePerspectiveStart{background:#075fce;color:white}
+.routePerspective .routePerspectiveStart:before{content:"";display:inline-block;width:17px;height:18px;background:white;clip-path:polygon(50% 0,100% 100%,50% 78%,0 100%)}
+.routePerspective .launchLocked,.routeRetries .launchLocked{opacity:1;background:#e8edf3;color:#4b6176;border:0}
+.launchLocked:before{content:"";width:15px;height:17px;background:center no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='17' fill='none' stroke='%234b6176' stroke-width='1.8'%3E%3Crect x='1' y='7' width='13' height='9' rx='2'/%3E%3Cpath d='M4 7V5a3.5 3.5 0 1 1 7 0v2'/%3E%3C/svg%3E")}
+.routePerspective .routePerspectiveToggle,.routePerspective .pilotLaunch{border-radius:24px}
+.routePerspective .routePerspectiveScale{font-size:10px;background:#ffffffec;color:#334e68;padding:3px 7px}
+.routePerspective.nightMap .routePerspectiveFooter .roadProbe,.nightMap .whyLocked{background:#2b4664;color:white}
+@media(min-width:800px),(orientation:landscape) and (max-height:540px){.routePerspective .routePerspectiveTop{padding:8px 54px 9px 12px;border-radius:15px}.routePerspective.liveTrip .routeSpeedRow{position:static}.routePerspective.liveTrip .routeLiveSpeed{font-size:16px;padding:3px 9px}.routePerspective .routePerspectiveFooter{padding:8px;gap:4px}.routePerspective.liveTrip .routePerspectiveDistance{font-size:25px}.routePerspective.liveTrip .routePerspectiveInstruction{font-size:16px}}
+.routePerspective .launchActions{display:flex;gap:6px;min-width:0}
+.routePerspective .launchActions button{flex:1;min-width:0}
+#destinationSearch.tripSearchPanel #cityEndFinder{border:0;border-top:1px solid #e6eaef}
+.navigationMode .head{box-shadow:0 2px 10px #12345113}
+.routePerspectiveChoice{min-width:0;display:grid;gap:4px}
+.routePickHeading{display:flex;align-items:center;justify-content:space-between;font-size:14px;min-height:23px}
+.routePickGrid{display:grid;gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.routePickGrid .routePickCard{display:grid;text-align:left;justify-items:start;gap:2px;align-content:start;padding:9px 10px 10px;min-width:0;min-height:80px;border:1.5px solid #d5e0ee;border-radius:16px;background:#f6f9fd;color:#183251;white-space:normal;overflow-wrap:anywhere;line-height:1.21;box-shadow:none}
+.routePickGrid .routePickCard[aria-pressed=true]{border-color:#1267d4;background:#e8f2ff;box-shadow:inset 0 0 0 1px #1267d4}
+.routePickMark{font-size:13px;font-weight:650;color:#075cc7}
+.routePickMinutes{font-size:21px;letter-spacing:-.6px}
+.routePickRoad,.routePickCard small{font-size:12px;font-weight:550;white-space:normal;overflow-wrap:anywhere}
+.routePickCard small{color:#486280}
+.routePickCard .verifyHeight{color:#894700}
+.keepRoute{min-height:40px;padding:4px 7px;background:transparent;color:#075cc7;font-size:13px;border:none;font-weight:650}
+.nightMap .keepRoute{color:#addbff}
+.routePerspective .routePerspectiveFooter:has(.routePerspectiveChoice){max-height:53dvh;overflow-y:auto;gap:6px;padding:9px 12px 10px}
+.routePerspective .routePerspectiveFooter:has(.routePerspectiveChoice) .routePerspectiveWarning{font-size:13px;line-height:1.26;margin:0}
+.routePerspective .routePerspectiveFooter:has(.routePerspectiveChoice) .routePerspectiveMetric span{font-size:10px}
+.routePerspective .routePerspectiveFooter:has(.routePerspectiveChoice) .routePerspectiveControls{margin-top:5px}
+@media(min-width:800px),(orientation:landscape) and (max-height:540px){.routePerspective .routePerspectiveFooter:has(.routePerspectiveChoice){max-height:55vh}}
+.routePickCard .routePickMark{display:flex;align-items:center;gap:6px}
+.routePickCard .routePickMark:before{content:"";width:17px;height:5px;border-radius:4px;background:#91a7c7}
+.routePickCard.shownRoute .routePickMark:before{background:#1665db}
+.routePerspective:not(.nightMap) .routePickHeading{color:#1b3249}
+.routePerspective .routePickHeading{font-size:15px}
+.routePerspective .routePickGrid .routePickCard{padding:8px 10px}
+
+
+/* Avviso automatico non interattivo. Nessuna modifica alle azioni di guida. */
+.routePerspective .routePerspectiveTraffic:not([hidden]){display:grid;min-width:0;gap:3px;margin:0;padding:8px 11px;background:#fff2d5;border:1px solid #f3d9a1;border-radius:12px;color:#693708;line-height:1.28;overflow-wrap:anywhere}
+.routePerspective .routePerspectiveTraffic[hidden],.routeTraffic[hidden]{display:none!important}
+.routePerspective .watchLine{font-size:13px;font-weight:700;color:inherit}
+.routePerspective .watchMore{font-size:12px;font-weight:500;color:inherit}
+.routePerspective .routePickCard .watchBadge{color:#754500;background:#ffedc8;font-size:11px;border-radius:6px;padding:2px 4px;line-height:1.18}
+.routePerspective.nightMap .routePerspectiveTraffic:not([hidden]){background:#47351d;color:#ffe4a8;border-color:#785629}
+.routePerspective .routePerspectiveCredit{line-height:1.2}
+
+.routePerspective .routePerspectiveTraffic.yieldToGuidance{display:none!important}
+.plannerCover[hidden]{display:none!important}
+
+#offlinePanel.awaitRegion #activeMapTitle,#offlinePanel.awaitRegion #activeMapMeta,#offlinePanel.awaitRegion #openNationalRoute,#offlinePanel.awaitRegion #nationalMobileOption,#offlinePanel.awaitRegion #nationalDownloadFeedback,#offlinePanel.awaitRegion #nationalDownloadFeedback+.coverageFacts,#offlinePanel.awaitRegion #nationalRollback{display:none!important}
+
+/* Map preparation lives with the selected journey, separate from active guidance. */
+.dockBody #nativeResult .worldTrip{padding:12px;background:#fff;border:1px solid #d5e0ee;border-radius:16px;display:grid;gap:8px;min-width:0;text-align:start;overflow-wrap:anywhere}
+.worldTrip strong{color:#102a47;font-size:1.04rem}
+.worldTrip .worldForm{display:grid;gap:8px;min-width:0}
+.worldTrip [hidden]{display:none!important}
+.dockBody #nativeResult .worldTrip p{font-size:.85rem;line-height:1.4;margin:0;color:#415770}
+.worldTrip .worldStatus:empty{display:none}
+.worldTrip .worldChoices{background:#edf4ff;padding:0 10px;border-radius:12px;min-width:0}
+.dockBody #nativeResult .worldChoices summary{padding:12px 0;min-height:44px;font-size:.94rem;color:#134e9a;cursor:pointer}
+.worldTrip label.worldCheck{display:flex;align-items:center;gap:9px;min-height:42px;padding:3px 0;margin:0;line-height:1.3;font-size:.93rem;color:#173652}
+.worldTrip .worldCheck input[type=checkbox]{width:20px;height:20px;min-height:0;flex:0 0 20px;margin:0;accent-color:#125ec4}
+.worldTrip button{width:100%;min-height:46px;white-space:normal;line-height:1.3}
+.worldTrip button:disabled{opacity:.6}
+#offlinePanel .worldSearch{margin:0 0 6px;min-height:46px}
+
+/* Map rehearsal is isolated from live guidance. */
+.routePerspective .routeDemo{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.routePerspective .routeDemo[hidden],.routeDemo [hidden],.routePerspective.liveTrip .routeDemo,
+.routePerspective.rehearsing :is(.routePerspectiveStart,.launchLocked,.launchActions,.routePerspectiveChoice,.routePerspectiveTraffic,.routePerspectiveCameraNote,.routePerspectiveData,.pilotLaunch){display:none!important}
+.routeDemo button{flex:1 1 auto;min-height:44px;border:0;border-radius:13px;font-size:.81rem;font-weight:750;line-height:1.15;padding:6px 9px;background:#e6f0fc;color:#114989}
+.routeDemo .demoPlay{background:#0d5272;color:white}
+.routeDemo .demoJump{background:#fff0d6;color:#844404}
+.routeDemo .demoQuit{background:#223748;color:white}
+.nightMap .routeDemo button{background:#25405a;color:#e3efff}
+.nightMap .routeDemo .demoJump{background:#583f1f;color:#ffdca2}
+.nightMap .routeDemo .demoPlay{background:#a2e3f3;color:#0b3645}
+.routePerspective.rehearsing .routePerspectiveTop{background:#0d4b5c}
+.routePerspective.rehearsing .routePerspectiveBadge{color:#bcf5fc}
+.routePerspective.rehearsing .routePerspectiveDistance{font-size:clamp(18px,4.7vw,24px)}
+.routePerspective.rehearsing .routePerspectiveFooter{gap:7px}
+@media (max-width:380px){.routeDemo button{padding:5px 7px;font-size:.76rem}}
+
+.navigationSettings .tripBackground{display:flex;align-items:flex-start;gap:12px;padding:14px;min-height:48px;height:auto;white-space:normal;line-height:1.45;overflow-wrap:anywhere}
+.tripBackground input[type=checkbox]{flex:0 0 24px;width:24px;height:24px;margin:0}
+.tripBackground span{min-width:0;white-space:normal}
+/* BusGPS · cabina */
+body.navigationMode{--nav:#10283d;--sea:#006e68;--soft:#e6f5f2;--ink:#112f43;--shade:0 6px 20px #13324a20,0 1px 3px #1831431a;font-family:system-ui,-apple-system,sans-serif;-webkit-tap-highlight-color:transparent}
+body.navigationMode>header{background:#10283d;color:white;border:0;border-radius:22px 22px 0 0;box-shadow:none;padding-bottom:8px}
+body.navigationMode .head{height:52px;min-height:52px;box-shadow:none;background:transparent;padding:4px 10px 0 14px}
+body.navigationMode .brand{color:#fff;font-size:19px;letter-spacing:-.65px}
+body.navigationMode .brand span{color:#71e4cc}
+body.navigationMode .brand img{width:30px;height:30px;border-radius:10px}
+body.navigationMode>header .creatorSignature{font-size:11px;color:#c5d6e5;text-align:left;padding:0 12px 8px 17px}
+body.navigationMode>header .creatorSignature strong{color:#e2eef5;font-weight:600}
+body.navigationMode .head .mapBarButton{background:#203e56;border:none;border-radius:13px;color:#fff;min-height:44px;font-weight:600;box-shadow:none}
+body.navigationMode .head #showOfflinePanel.needsMap{background:#a2f2dd;color:#103e40}
+body.navigationMode .destinationSearch.tripSearchPanel{top:80px;border:0;border-radius:0 0 22px 22px;padding:3px 9px 5px;filter:none;box-shadow:0 10px 16px -6px #102e4433}
+#destinationSearch.tripSearchPanel label:before{border-color:var(--sea);width:12px;height:12px}
+#destinationSearch.tripSearchPanel #cityEndFinder label:before{background:#e5553b}
+#destinationSearch.tripSearchPanel input:not([type=checkbox]){font-size:16px;color:var(--ink);font-weight:550;letter-spacing:-.24px}
+#destinationSearch.tripSearchPanel input::placeholder{color:#52677b;font-weight:450}
+body.navigationMode .overviewTools{gap:0;box-shadow:var(--shade);border-radius:18px;background:#fff;right:13px;overflow:hidden}
+body.navigationMode .overviewTools button{border:0;border-radius:0;color:var(--ink);box-shadow:none;background:#fff;margin:0;width:48px;height:48px;line-height:1;font-size:23px}
+body.navigationMode .overviewTools button+button{border-top:1px solid #e3eaef}
+body.navigationMode .overviewTools #overviewGps{color:var(--sea);background:#e2f6f1}
+body.navigationMode .overviewTools #overviewGps[aria-pressed=true]{color:white;background:var(--sea)}
+body.navigationMode #overviewCanvas,.routePerspective canvas{touch-action:none;user-select:none;-webkit-user-select:none}
+body.navigationMode .navigationWorkspace>#quickRoute{background:white;border:0;box-shadow:var(--shade);padding:10px 16px 15px;border-radius:24px}
+body.navigationMode .quickRoute .dockHandle{background:#bdcdd5;border-radius:5px;width:42px;height:4px;touch-action:none;cursor:grab}
+body.navigationMode .quickRoute .dockTitleGroup h2{color:var(--ink);font-size:18px;font-weight:720;letter-spacing:-.45px}
+body.navigationMode .quickRoute .dockSubtitle{font-size:12px;color:#587184}
+body.navigationMode .quickRoute.compact .dockToggle,body.navigationMode #nativePlan{background:#006c64;border-radius:16px;color:white;font-size:14px;min-height:50px;box-shadow:0 3px 7px #00584f25}
+body.navigationMode #quickStops,body.navigationMode .quickRoute:not(.compact) .dockToggle{background:var(--soft);color:#00615b;border:0;border-radius:14px;min-height:46px}
+body.navigationMode .quickRoute .dockFoot button{color:#00645e}
+body.navigationMode button:active:not(:disabled){filter:brightness(.91)}
+body.navigationMode button:focus-visible{outline:3px solid #ef972d;outline-offset:-3px}
+body.navigationMode :is(.navigationSettings,.plannerCover){box-shadow:var(--shade);border-radius:21px}
+body.navigationMode :is(.navigationSettings,.plannerCover) label{white-space:normal;line-height:1.35;height:auto;overflow-wrap:anywhere}
+body.navigationMode .routePerspectiveTop{background:#0b4447;border-radius:20px;box-shadow:var(--shade)}
+body.navigationMode .routePerspectiveFooter{border-radius:22px;box-shadow:var(--shade)}
+@media(max-width:365px){body.navigationMode .brand{font-size:16px}body.navigationMode .head .mapBarButton{padding:0 6px;font-size:12px}body.navigationMode .head{padding:3px 7px 0}body.navigationMode .quickRoute.compact .dockToggle{font-size:13px;padding:0 9px}body.navigationMode .quickRoute .dockTitleGroup h2{font-size:15px}}
+@media(min-width:700px){body.navigationMode .destinationSearch.tripSearchPanel{width:420px;left:12px}body.navigationMode .overviewTools{right:22px;top:24px;bottom:auto}}
+@media(prefers-reduced-motion:no-preference){body.navigationMode button{transition:background-color .16s,filter .12s}}
+body.navigationMode>header{padding-bottom:0}
+body.navigationMode .destinationSearch.tripSearchPanel{top:83px}
+body.navigationMode .quickRoute .dockHandle{position:relative}
+body.navigationMode .quickRoute .dockHandle::after{position:absolute;content:"";inset:-10px -54px}
+body.navigationMode .head .mapBarButton{max-height:none;white-space:normal;height:auto;line-height:1.15}
+#destinationSearch.tripSearchPanel :is(#quickGps,#pickDestination){background-color:#f0f5f8}
+body.navigationMode .dockTitleGroup{min-width:0}
+body.navigationMode .dockTitleGroup h2{overflow-wrap:anywhere;white-space:normal}
+body.navigationMode .dockTitleGroup[role=button]{cursor:pointer;min-height:44px;display:grid;align-content:center}
+body.navigationMode .dockTitleGroup[role=button]:focus-visible{outline:2px solid #006c64}
+body.navigationMode #destinationSearch input:not(:focus){text-overflow:ellipsis}
+@media(min-width:700px) and (max-height:520px){body.navigationMode .navigationWorkspace>#quickRoute{max-height:calc(100% - var(--trip-search-bottom,210px) - 17px);overflow-y:auto}}
+@media(max-width:699px) and (max-height:730px){body.navigationMode .tripExpanded .overviewTools{flex-direction:row;right:11px;top:calc(var(--trip-search-bottom,190px) + 6px)}}
