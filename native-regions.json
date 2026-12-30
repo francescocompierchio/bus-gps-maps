@@ -1312,5 +1312,19 @@
     "planning_only": true,
     "country_code": "US",
     "partial_coverage": true
+  },
+  {
+    "id": "us/rhode-island",
+    "name": "United States · Rhode Island",
+    "file": "BusGPS-us--rhode-island-20261229.tbv",
+    "sha256": "92ef5716b131d539c740a79a795b0e8f391ab7ae193e5d6b5b49a0581fc40b11",
+    "bytes": 24334380,
+    "unpacked": 75638784,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-us-rhode-island/BusGPS-us--rhode-island-20261229.tbv",
+    "published": true,
+    "source_date": "2026-12-29",
+    "planning_only": true,
+    "country_code": "US",
+    "partial_coverage": true
   }
 ]
