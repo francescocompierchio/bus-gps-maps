@@ -1240,5 +1240,19 @@
     "planning_only": true,
     "country_code": "FR",
     "partial_coverage": true
+  },
+  {
+    "id": "madrid",
+    "name": "España · Comunidad de Madrid",
+    "file": "BusGPS-madrid-20261229.tbv",
+    "bytes": 70599705,
+    "sha256": "bbfe81acad0552a4b25e86f7c8cbacad08fa56b46718fd332187ce25caf12142",
+    "unpacked": 207454208,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-madrid/BusGPS-madrid-20261229.tbv",
+    "published": true,
+    "source_date": "2026-12-29",
+    "planning_only": true,
+    "country_code": "ES",
+    "partial_coverage": true
   }
 ]
