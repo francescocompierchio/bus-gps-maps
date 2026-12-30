@@ -1254,5 +1254,19 @@
     "planning_only": true,
     "country_code": "ES",
     "partial_coverage": true
+  },
+  {
+    "id": "valencia",
+    "name": "España · Comunitat Valenciana",
+    "file": "BusGPS-valencia-20261229.tbv",
+    "bytes": 107396319,
+    "sha256": "b4d8ae0e9174ea1a51541d85df5204a6d750de8a03e07fe52f8148bf96702e4c",
+    "unpacked": 290748416,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-valencia/BusGPS-valencia-20261229.tbv",
+    "published": true,
+    "source_date": "2026-12-29",
+    "planning_only": true,
+    "country_code": "ES",
+    "partial_coverage": true
   }
 ]
