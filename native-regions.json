@@ -1268,5 +1268,33 @@
     "planning_only": true,
     "country_code": "ES",
     "partial_coverage": true
+  },
+  {
+    "id": "hamburg",
+    "name": "Deutschland · Hamburg",
+    "file": "BusGPS-hamburg-20261229.tbv",
+    "bytes": 34828637,
+    "sha256": "59b23aef858e1e28cce66161a02bc22a591fff5f620d13a90be4826f6fa8560a",
+    "unpacked": 112439296,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-nord-deutschland/BusGPS-hamburg-20261229.tbv",
+    "published": true,
+    "source_date": "2026-12-29",
+    "planning_only": true,
+    "country_code": "DE",
+    "partial_coverage": true
+  },
+  {
+    "id": "schleswig-holstein",
+    "name": "Deutschland · Schleswig-Holstein",
+    "file": "BusGPS-schleswig-holstein-20261229.tbv",
+    "bytes": 82777041,
+    "sha256": "c5c4ad1dc86a668fc677124c9dd52d9d57be4ca332bb713abd1f4b6b48dd964e",
+    "unpacked": 237867008,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-nord-deutschland/BusGPS-schleswig-holstein-20261229.tbv",
+    "published": true,
+    "source_date": "2026-12-29",
+    "planning_only": true,
+    "country_code": "DE",
+    "partial_coverage": true
   }
 ]
