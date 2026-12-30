@@ -1217,15 +1217,17 @@
   },
   {
     "id": "saarland",
-    "name": "Germany · Saarland",
-    "file": "BusGPS-saarland-20261229.tbv",
-    "bytes": 26604630,
-    "sha256": "c6f00b4c9f5decfd7b86ec0a144a5dcb2482f9884c3b5326a641495c3e30d5a8",
-    "unpacked": 81516544,
-    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-node-audit1/BusGPS-saarland-20261229.tbv",
+    "name": "Deutschland · Saarland",
+    "file": "BusGPS-saarland-20261229-audit1.tbv",
+    "bytes": 26609682,
+    "sha256": "d63187de6b69551e62dc794a8f783ca4db5269b90746a5f3b6a6a7532c737d74",
+    "unpacked": 81528832,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-saarland/BusGPS-saarland-20261229-audit1.tbv",
     "published": true,
     "source_date": "2026-12-29",
-    "planning_only": true
+    "planning_only": true,
+    "country_code": "DE",
+    "partial_coverage": true
   },
   {
     "id": "ile-de-france",
