@@ -146,13 +146,13 @@
   {
     "id": "croatia",
     "name": "Croatia",
-    "file": "BusGPS-croatia-20261227.tbv",
-    "sha256": "144678b680a1a0c6f7d44d4862a7ce7caa73aa7f9e60d60a7677f7447cbd8e40",
-    "bytes": 107633863,
-    "unpacked": 280356864,
-    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261227-batch2/BusGPS-croatia-20261227.tbv",
+    "file": "BusGPS-croatia-20261229.tbv",
+    "bytes": 107677895,
+    "sha256": "f9b3e90a04f49cc979329f917c6c83967fdf8223b01c8fde4e2a3bbc9e7bf94f",
+    "unpacked": 280461312,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-node-audit1/BusGPS-croatia-20261229.tbv",
     "published": true,
-    "source_date": "2026-12-27",
+    "source_date": "2026-12-29",
     "planning_only": true
   },
   {
@@ -754,8 +754,7 @@
     "published": true,
     "source_date": "2026-12-27",
     "planning_only": true
-  }
-,
+  },
   {
     "id": "italy",
     "name": "Italia",
@@ -768,8 +767,7 @@
     "source_date": "2026-12-26",
     "planning_only": true,
     "audit_revision": "audit3"
-  }
-,
+  },
   {
     "id": "jordan",
     "name": "Jordan",
@@ -1216,5 +1214,17 @@
     "source_date": "2026-12-27",
     "planning_only": true,
     "country_code": "NL"
+  },
+  {
+    "id": "saarland",
+    "name": "Germany · Saarland",
+    "file": "BusGPS-saarland-20261229.tbv",
+    "bytes": 26604630,
+    "sha256": "c6f00b4c9f5decfd7b86ec0a144a5dcb2482f9884c3b5326a641495c3e30d5a8",
+    "unpacked": 81516544,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-node-audit1/BusGPS-saarland-20261229.tbv",
+    "published": true,
+    "source_date": "2026-12-29",
+    "planning_only": true
   }
 ]
