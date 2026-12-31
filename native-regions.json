@@ -1482,11 +1482,11 @@
   {
     "id": "tasmania",
     "name": "Australia · Tasmania",
-    "file": "BusGPS-tasmania-20261230.tbv",
-    "bytes": 23849414,
-    "sha256": "2bcb044a41f0577dcf85f460b2860340a9430f3b998932c884e48d59ba332d07",
-    "unpacked": 65906688,
-    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch21/BusGPS-tasmania-20261230.tbv",
+    "file": "BusGPS-tasmania-20261230-audit1.tbv",
+    "bytes": 25150270,
+    "sha256": "c1a4bcb856d869f73b95ece7dd59920c5debe419147afd34f7cb6b336cd7ec0e",
+    "unpacked": 73926656,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-timezones-audit1-au/BusGPS-tasmania-20261230-audit1.tbv",
     "published": true,
     "source_date": "2026-12-30",
     "planning_only": true
@@ -1650,11 +1650,11 @@
   {
     "id": "queensland",
     "name": "Australia · Queensland",
-    "file": "BusGPS-queensland-20261230.tbv",
-    "bytes": 128039337,
-    "sha256": "5d9b23c754e657514a44d62c1569f8142bb4e7bcef482b3906e26ff37c7eeb0b",
-    "unpacked": 360646656,
-    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch23-au/BusGPS-queensland-20261230.tbv",
+    "file": "BusGPS-queensland-20261230-audit1.tbv",
+    "bytes": 129812839,
+    "sha256": "8ea2b58bd68b34c037ddf9813c8e1b5d7bc32b74688b829cd6310517448650e3",
+    "unpacked": 369371136,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-timezones-audit1-au/BusGPS-queensland-20261230-audit1.tbv",
     "published": true,
     "source_date": "2026-12-30",
     "planning_only": true
