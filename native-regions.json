@@ -1368,5 +1368,19 @@
     "partial_coverage": true,
     "published": true,
     "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-prince-edward-island/BusGPS-prince-edward-island-20261230.tbv"
+  },
+  {
+    "file": "BusGPS-new-brunswick-20261230.tbv",
+    "bytes": 23885630,
+    "sha256": "4d0a42649bf9f77a8b64232710a57b385fa03648db66f8a6f1f7a1615bec6ee9",
+    "id": "new-brunswick",
+    "name": "Canada · New Brunswick",
+    "unpacked": 69742592,
+    "source_date": "2026-12-30",
+    "planning_only": true,
+    "country_code": "CA",
+    "partial_coverage": true,
+    "published": true,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-new-brunswick/BusGPS-new-brunswick-20261230.tbv"
   }
 ]
