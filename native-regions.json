@@ -1422,11 +1422,11 @@
   {
     "id": "seychelles",
     "name": "Seychelles",
-    "file": "BusGPS-seychelles-20261230.tbv",
-    "bytes": 1552017,
-    "sha256": "da1f4e388795f8eeaf6b487508fda359dd89fc91f307537b8b275e6c8485f8e2",
-    "unpacked": 9203712,
-    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch20/BusGPS-seychelles-20261230.tbv",
+    "file": "BusGPS-seychelles-20261230-audit1.tbv",
+    "bytes": 2056719,
+    "sha256": "9f4ab75d2eaea7b3093f247473a9b52f34d99626d0cc1d23b5db188141322b0e",
+    "unpacked": 16293888,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-timezones-audit1-seychelles/BusGPS-seychelles-20261230-audit1.tbv",
     "published": true,
     "source_date": "2026-12-30",
     "planning_only": true
