@@ -1682,5 +1682,65 @@
     "published": true,
     "source_date": "2026-12-30",
     "planning_only": true
+  },
+  {
+    "id": "canary-islands",
+    "name": "Canary Islands · Spain",
+    "file": "BusGPS-canary-islands-20261230.tbv",
+    "bytes": 40070414,
+    "sha256": "5f6df79ebdbf49052ed3e9e2727894b7373e480885a9c299bae6198ef6d95b12",
+    "unpacked": 110282752,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch24-islands/BusGPS-canary-islands-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "comores",
+    "name": "Comores · geographic extract",
+    "file": "BusGPS-comores-20261230.tbv",
+    "bytes": 1938623,
+    "sha256": "6c4f9cb5bc99be687cb2ceab699131aa7d9928d6412b643f65305c9953c1c459",
+    "unpacked": 10045440,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch24-islands/BusGPS-comores-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "marshall-islands",
+    "name": "Marshall Islands",
+    "file": "BusGPS-marshall-islands-20261230.tbv",
+    "bytes": 1163814,
+    "sha256": "c222945c969e824ce497b1020b04355009541bc684692163799dbb9c970c983a",
+    "unpacked": 8286208,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch24-islands/BusGPS-marshall-islands-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "kiribati",
+    "name": "Kiribati",
+    "file": "BusGPS-kiribati-20261230.tbv",
+    "bytes": 1334198,
+    "sha256": "a85129d3f94956b68c3b95ac18857aa62cf823d3818422ce8b36ed0d5d282753",
+    "unpacked": 8652800,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch24-islands/BusGPS-kiribati-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "nauru",
+    "name": "Nauru",
+    "file": "BusGPS-nauru-20261230.tbv",
+    "bytes": 815646,
+    "sha256": "21069257d42f413422dc33460eed998005e5b2ab2a4ef8081f4f96cd73dbd78a",
+    "unpacked": 7387136,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch24-islands/BusGPS-nauru-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
   }
 ]
