@@ -1340,5 +1340,19 @@
     "planning_only": true,
     "country_code": "US",
     "partial_coverage": true
+  },
+  {
+    "id": "nova-scotia",
+    "name": "Canada · Nova Scotia",
+    "file": "BusGPS-nova-scotia-20261229.tbv",
+    "bytes": 30635842,
+    "sha256": "3b635dd334fc969800330b203903f91bb1c413fe312c9aa310efe6f46045e934",
+    "unpacked": 85745664,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261229-nova-scotia/BusGPS-nova-scotia-20261229.tbv",
+    "published": true,
+    "source_date": "2026-12-29",
+    "planning_only": true,
+    "country_code": "CA",
+    "partial_coverage": true
   }
 ]
