@@ -1634,5 +1634,53 @@
     "published": true,
     "source_date": "2026-12-30",
     "planning_only": true
+  },
+  {
+    "id": "western-australia",
+    "name": "Australia · Western Australia",
+    "file": "BusGPS-western-australia-20261230.tbv",
+    "bytes": 86091553,
+    "sha256": "3b26563898849dd6c417920d2792da348e0c172046bc24f8579eac60e11f021e",
+    "unpacked": 240773120,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch23-au/BusGPS-western-australia-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "queensland",
+    "name": "Australia · Queensland",
+    "file": "BusGPS-queensland-20261230.tbv",
+    "bytes": 128039337,
+    "sha256": "5d9b23c754e657514a44d62c1569f8142bb4e7bcef482b3906e26ff37c7eeb0b",
+    "unpacked": 360646656,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch23-au/BusGPS-queensland-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "victoria",
+    "name": "Australia · Victoria",
+    "file": "BusGPS-victoria-20261230.tbv",
+    "bytes": 184846738,
+    "sha256": "38d510e6ae98c216142522dce4a04923c612f837fa603e55a2c30a63a41720b1",
+    "unpacked": 526858240,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch23-au/BusGPS-victoria-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "new-south-wales",
+    "name": "Australia · New South Wales (with ACT and JBT)",
+    "file": "BusGPS-new-south-wales-20261230.tbv",
+    "bytes": 193947579,
+    "sha256": "7e77daaccd2e9279844f980cf4c8b15a55f40dc646ce9c44d834e4c0618a8796",
+    "unpacked": 543145984,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch23-au/BusGPS-new-south-wales-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
   }
 ]
