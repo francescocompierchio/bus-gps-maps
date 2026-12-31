@@ -1354,5 +1354,19 @@
     "planning_only": true,
     "country_code": "CA",
     "partial_coverage": true
+  },
+  {
+    "file": "BusGPS-prince-edward-island-20261230.tbv",
+    "bytes": 5824699,
+    "sha256": "ce353944699cc898b41b51d7bd33ab7eba5e25bec7c2389e246e6a047bcf6945",
+    "id": "prince-edward-island",
+    "name": "Canada · Prince Edward Island",
+    "unpacked": 21819392,
+    "source_date": "2026-12-30",
+    "planning_only": true,
+    "country_code": "CA",
+    "partial_coverage": true,
+    "published": true,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-prince-edward-island/BusGPS-prince-edward-island-20261230.tbv"
   }
 ]
