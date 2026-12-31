@@ -1538,5 +1538,101 @@
     "published": true,
     "source_date": "2026-12-30",
     "planning_only": true
+  },
+  {
+    "id": "cook-islands",
+    "name": "Cook Islands",
+    "file": "BusGPS-cook-islands-20261230.tbv",
+    "bytes": 1116404,
+    "sha256": "8b8099394f3228015c002745e262a992b079b8c9528bb6a703ae338a8e1cef6f",
+    "unpacked": 8097792,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-cook-islands-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "solomon-islands",
+    "name": "Solomon Islands",
+    "file": "BusGPS-solomon-islands-20261230.tbv",
+    "bytes": 3215111,
+    "sha256": "78e878a3f90ceaef7b0fd9b41e0c70fdccbdfef4e5cb4c53920206289198fa60",
+    "unpacked": 12843008,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-solomon-islands-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "wallis-et-futuna",
+    "name": "Wallis et Futuna",
+    "file": "BusGPS-wallis-et-futuna-20261230.tbv",
+    "bytes": 829115,
+    "sha256": "ee84a4727d09c90214b93c0082825af0025ac3b7ce3ab5efc62106f275603cf1",
+    "unpacked": 7487488,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-wallis-et-futuna-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "maldives",
+    "name": "Maldives",
+    "file": "BusGPS-maldives-20261230.tbv",
+    "bytes": 3351550,
+    "sha256": "dd6e86702006d0f1a6a46cbfcea382ce82069d51f93946c0d4b45d5c8d375637",
+    "unpacked": 14600192,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-maldives-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "gabon",
+    "name": "Gabon",
+    "file": "BusGPS-gabon-20261230.tbv",
+    "bytes": 8441370,
+    "sha256": "309f51e97a2878c95c2bb290e786cc1d9a5ce5e7173598947e28be76ce0c43b3",
+    "unpacked": 26128384,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-gabon-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "equatorial-guinea",
+    "name": "Equatorial Guinea",
+    "file": "BusGPS-equatorial-guinea-20261230.tbv",
+    "bytes": 3624548,
+    "sha256": "59e408f37d85456ba5a50b1b20e8033a552d054c0e66bbae5c3dbec6b1793576",
+    "unpacked": 14129152,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-equatorial-guinea-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "greenland",
+    "name": "Greenland",
+    "file": "BusGPS-greenland-20261230.tbv",
+    "bytes": 2713645,
+    "sha256": "d7b5f34c32b3ba721d0c8630dea9ed9cf3bb6b52366ae956a4b39b773fef614d",
+    "unpacked": 12521472,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-greenland-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "us/puerto-rico",
+    "name": "Puerto Rico",
+    "file": "BusGPS-us--puerto-rico-20261230.tbv",
+    "bytes": 33813144,
+    "sha256": "f9d5c4714536f7684acf011f0607dff8feb09039d25f6ac679dc28ea3853499d",
+    "unpacked": 105637888,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch22/BusGPS-us--puerto-rico-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
   }
 ]
