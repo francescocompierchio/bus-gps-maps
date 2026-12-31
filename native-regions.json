@@ -1382,5 +1382,77 @@
     "partial_coverage": true,
     "published": true,
     "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-new-brunswick/BusGPS-new-brunswick-20261230.tbv"
+  },
+  {
+    "id": "act",
+    "name": "Australia · Australian Capital Territory",
+    "file": "BusGPS-act-20261230.tbv",
+    "bytes": 19249659,
+    "sha256": "8a5405691f5c571f2d1dec82540355355b974566990b0a943fe5c5eaca5d1abf",
+    "unpacked": 63852544,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch20/BusGPS-act-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "south-australia",
+    "name": "Australia · South Australia",
+    "file": "BusGPS-south-australia-20261230.tbv",
+    "bytes": 54412924,
+    "sha256": "a4b4beb2f18cc0b269d01809982b8141d24555f0d4d7effd567e6f9dd9bbf0fe",
+    "unpacked": 154865664,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch20/BusGPS-south-australia-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "faroe-islands",
+    "name": "Faroe Islands",
+    "file": "BusGPS-faroe-islands-20261230.tbv",
+    "bytes": 4847984,
+    "sha256": "42b486f54a8f874664556ca2300f3e1be68ef44f9a5643ee7614200380102897",
+    "unpacked": 18186240,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch20/BusGPS-faroe-islands-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "seychelles",
+    "name": "Seychelles",
+    "file": "BusGPS-seychelles-20261230.tbv",
+    "bytes": 1552017,
+    "sha256": "da1f4e388795f8eeaf6b487508fda359dd89fc91f307537b8b275e6c8485f8e2",
+    "unpacked": 9203712,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch20/BusGPS-seychelles-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "tonga",
+    "name": "Tonga",
+    "file": "BusGPS-tonga-20261230.tbv",
+    "bytes": 1848649,
+    "sha256": "390a6213119d8a2e30f69fc938fdd417ce52f8a1168a191e35e705df6191ac29",
+    "unpacked": 10317824,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch20/BusGPS-tonga-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
+  },
+  {
+    "id": "monaco",
+    "name": "Monaco",
+    "file": "BusGPS-monaco-20261230.tbv",
+    "bytes": 1240861,
+    "sha256": "72a7d86d54f97443d32056047f6cdb5222d147e236104cae5c4a0d1e987b6f23",
+    "unpacked": 8679424,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20261230-batch20/BusGPS-monaco-20261230.tbv",
+    "published": true,
+    "source_date": "2026-12-30",
+    "planning_only": true
   }
 ]
