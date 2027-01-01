@@ -1766,5 +1766,17 @@
     "published": true,
     "source_date": "2026-12-31",
     "planning_only": true
+  },
+  {
+    "id": "micronesia",
+    "name": "Micronesia",
+    "file": "BusGPS-micronesia-20261231-audit1.tbv",
+    "sha256": "a2c64cb58ac271386dca3d714da5bfe56b2135c2983ae35d2190a895857e7a30",
+    "bytes": 1817339,
+    "unpacked": 15435754,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270101-micronesia/BusGPS-micronesia-20261231-audit1.tbv",
+    "published": true,
+    "source_date": "2026-12-31",
+    "planning_only": true
   }
 ]
