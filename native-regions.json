@@ -1826,5 +1826,17 @@
     "published": true,
     "source_date": "2026-12-31",
     "planning_only": true
+  },
+  {
+    "id": "mayotte",
+    "name": "Mayotte",
+    "file": "BusGPS-mayotte-20261231-audit1.tbv",
+    "sha256": "a74019be6515910b46acd9faf6be571f685eca4d566c98746df5aa84bf0f6622",
+    "bytes": 4347657,
+    "unpacked": 23173395,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270101-mayotte/BusGPS-mayotte-20261231-audit1.tbv",
+    "published": true,
+    "source_date": "2026-12-31",
+    "planning_only": true
   }
 ]
