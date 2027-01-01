@@ -1838,5 +1838,17 @@
     "published": true,
     "source_date": "2026-12-31",
     "planning_only": true
+  },
+  {
+    "id": "bermuda",
+    "name": "Bermuda",
+    "file": "BusGPS-bermuda-20261231-audit1.tbv",
+    "sha256": "74124985e78011c7631bd053a7e841673223629c9aa5a9d3c35598877118c9ef",
+    "bytes": 2325197,
+    "unpacked": 17453299,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270101-bermuda/BusGPS-bermuda-20261231-audit1.tbv",
+    "published": true,
+    "source_date": "2026-12-31",
+    "planning_only": true
   }
 ]
