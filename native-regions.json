@@ -1742,5 +1742,17 @@
     "published": true,
     "source_date": "2026-12-30",
     "planning_only": true
+  },
+  {
+    "id": "sao-tome-and-principe",
+    "name": "São Tomé and Príncipe",
+    "file": "BusGPS-sao-tome-and-principe-20261231-audit1.tbv",
+    "sha256": "4a20b39e187018623b1625dec96cfb0a4141b67b63fd5eb455625f75c4876767",
+    "bytes": 1734014,
+    "unpacked": 15427584,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270101-sao-tome-principe/BusGPS-sao-tome-and-principe-20261231-audit1.tbv",
+    "published": true,
+    "source_date": "2026-12-31",
+    "planning_only": true
   }
 ]
