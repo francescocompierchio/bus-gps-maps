@@ -1814,5 +1814,17 @@
     "published": true,
     "source_date": "2026-12-31",
     "planning_only": true
+  },
+  {
+    "id": "eritrea",
+    "name": "Eritrea",
+    "file": "BusGPS-eritrea-20261231-audit2.tbv",
+    "sha256": "5119c4efd7b3656e4839b7bc62fda0255ca217f781a5f6c0b96ee9a96cf2fd5a",
+    "bytes": 10952103,
+    "unpacked": 38719039,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270101-eritrea/BusGPS-eritrea-20261231-audit2.tbv",
+    "published": true,
+    "source_date": "2026-12-31",
+    "planning_only": true
   }
 ]
