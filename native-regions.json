@@ -1802,5 +1802,17 @@
     "published": true,
     "source_date": "2026-12-31",
     "planning_only": true
+  },
+  {
+    "id": "saint-helena-ascension-and-tristan-da-cunha",
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "file": "BusGPS-saint-helena-ascension-and-tristan-da-cunha-20261231-audit1.tbv",
+    "sha256": "fbd3a0adadae52c8b95bcd45e4585af764deb648a2d32a9126faba9245fc07ad",
+    "bytes": 3439394,
+    "unpacked": 18254354,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270101-saint-helena/BusGPS-saint-helena-ascension-and-tristan-da-cunha-20261231-audit1.tbv",
+    "published": true,
+    "source_date": "2026-12-31",
+    "planning_only": true
   }
 ]
