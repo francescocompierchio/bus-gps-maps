@@ -1790,5 +1790,17 @@
     "published": true,
     "source_date": "2026-12-31",
     "planning_only": true
+  },
+  {
+    "id": "norfolk-island",
+    "name": "Norfolk Island",
+    "file": "BusGPS-norfolk-island-20261231-audit1.tbv",
+    "sha256": "db119dbf3aad6ad258b185b71832ff6a504f3433aa896ba396d0a3d219a9ea8c",
+    "bytes": 1337932,
+    "unpacked": 14567424,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270101-norfolk-island/BusGPS-norfolk-island-20261231-audit1.tbv",
+    "published": true,
+    "source_date": "2026-12-31",
+    "planning_only": true
   }
 ]
