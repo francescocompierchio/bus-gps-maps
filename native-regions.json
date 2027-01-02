@@ -1850,5 +1850,18 @@
     "published": true,
     "source_date": "2026-12-31",
     "planning_only": true
+  },
+  {
+    "id": "us/us-virgin-islands",
+    "name": "Virgin Islands (U.S.)",
+    "file": "BusGPS-us--us-virgin-islands-20270101-audit1.tbv",
+    "sha256": "cd06576022bc288b2c0d2afa1e20e88f83b0196bcdda69cb36aec9fddbbbb1a6",
+    "bytes": 3101297,
+    "unpacked": 19296256,
+    "url": "https://github.com/francescocompierchio/bus-gps-maps/releases/download/world-20270102-us-virgin-islands/BusGPS-us--us-virgin-islands-20270101-audit1.tbv",
+    "published": true,
+    "source_date": "2027-01-01",
+    "planning_only": true,
+    "country_code": "VI"
   }
 ]
